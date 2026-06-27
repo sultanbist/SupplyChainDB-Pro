@@ -1,0 +1,7 @@
+*.bak
+*.log
+*.tmp
+
+.vs/
+__pycache__/
+.ipynb_checkpoints/
