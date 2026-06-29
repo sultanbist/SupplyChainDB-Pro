@@ -1,0 +1,17 @@
+CREATE DATABASE SupplyChainDW;
+GO
+
+USE SupplyChainDW;
+GO
+
+CREATE SCHEMA dim;
+GO
+
+CREATE SCHEMA fact;
+GO
+
+CREATE SCHEMA staging;
+GO
+
+CREATE SCHEMA audit;
+GO
