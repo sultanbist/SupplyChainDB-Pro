@@ -1,0 +1,101 @@
+SupplierCode,SupplierName,SupplierCategory,Country,State,City,PaymentTerms,LeadTimeDays,Rating,Status,CreatedDate,ModifiedDate
+SUP0001,Bengaluru Industrial Supplies 1,Bearings,India,Karnataka,Bengaluru,Net 45,19,4.4,Active,2026-06-30,2026-06-30
+SUP0002,Munich Industrial Supplies 2,Castings,Germany,Bavaria,Munich,Net 15,9,4.7,Active,2026-06-30,2026-06-30
+SUP0003,Tokyo Industrial Supplies 3,Steel,Japan,Tokyo,Tokyo,Net 30,40,4.3,Active,2026-06-30,2026-06-30
+SUP0004,Munich Industrial Supplies 4,Packaging,Germany,Bavaria,Munich,Net 30,19,4.8,Active,2026-06-30,2026-06-30
+SUP0005,Munich Industrial Supplies 5,Packaging,Germany,Bavaria,Munich,Net 45,7,4.8,Active,2026-06-30,2026-06-30
+SUP0006,Shenzhen Industrial Supplies 6,Electronics,China,Guangdong,Shenzhen,Net 15,17,3.5,Active,2026-06-30,2026-06-30
+SUP0007,Munich Industrial Supplies 7,Paint,Germany,Bavaria,Munich,Net 15,5,4.0,Active,2026-06-30,2026-06-30
+SUP0008,Shenzhen Industrial Supplies 8,Chemicals,China,Guangdong,Shenzhen,Advance,5,3.7,Active,2026-06-30,2026-06-30
+SUP0009,Munich Industrial Supplies 9,Rubber,Germany,Bavaria,Munich,Net 30,9,4.6,Active,2026-06-30,2026-06-30
+SUP0010,Tokyo Industrial Supplies 10,Steel,Japan,Tokyo,Tokyo,Net 45,5,4.7,Active,2026-06-30,2026-06-30
+SUP0011,Munich Industrial Supplies 11,Fasteners,Germany,Bavaria,Munich,Net 15,9,4.7,Active,2026-06-30,2026-06-30
+SUP0012,Tokyo Industrial Supplies 12,Chemicals,Japan,Tokyo,Tokyo,Advance,33,3.7,Active,2026-06-30,2026-06-30
+SUP0013,Columbus Industrial Supplies 13,Electronics,USA,Ohio,Columbus,Net 45,42,4.9,Active,2026-06-30,2026-06-30
+SUP0014,Munich Industrial Supplies 14,Packaging,Germany,Bavaria,Munich,Net 45,25,4.7,Active,2026-06-30,2026-06-30
+SUP0015,Tokyo Industrial Supplies 15,Packaging,Japan,Tokyo,Tokyo,Net 30,39,3.9,Active,2026-06-30,2026-06-30
+SUP0016,Ahmedabad Industrial Supplies 16,Fasteners,India,Gujarat,Ahmedabad,Net 15,30,4.2,Inactive,2026-06-30,2026-06-30
+SUP0017,Tokyo Industrial Supplies 17,Paint,Japan,Tokyo,Tokyo,Net 30,14,4.6,Active,2026-06-30,2026-06-30
+SUP0018,Chennai Industrial Supplies 18,Electronics,India,Tamil Nadu,Chennai,Net 30,16,4.0,Active,2026-06-30,2026-06-30
+SUP0019,Munich Industrial Supplies 19,Steel,Germany,Bavaria,Munich,Net 60,11,4.2,Active,2026-06-30,2026-06-30
+SUP0020,Columbus Industrial Supplies 20,Fasteners,USA,Ohio,Columbus,Advance,34,3.5,Active,2026-06-30,2026-06-30
+SUP0021,Pune Industrial Supplies 21,Paint,India,Maharashtra,Pune,Net 45,20,3.7,Active,2026-06-30,2026-06-30
+SUP0022,Munich Industrial Supplies 22,Bearings,Germany,Bavaria,Munich,Net 15,15,3.1,Active,2026-06-30,2026-06-30
+SUP0023,Columbus Industrial Supplies 23,Electronics,USA,Ohio,Columbus,Net 45,13,4.9,Active,2026-06-30,2026-06-30
+SUP0024,Tokyo Industrial Supplies 24,Electronics,Japan,Tokyo,Tokyo,Net 45,17,3.3,Active,2026-06-30,2026-06-30
+SUP0025,Tokyo Industrial Supplies 25,Castings,Japan,Tokyo,Tokyo,Net 15,13,4.0,Active,2026-06-30,2026-06-30
+SUP0026,Tokyo Industrial Supplies 26,Paint,Japan,Tokyo,Tokyo,Net 30,41,5.0,Active,2026-06-30,2026-06-30
+SUP0027,Munich Industrial Supplies 27,Steel,Germany,Bavaria,Munich,Net 45,21,3.8,Active,2026-06-30,2026-06-30
+SUP0028,Munich Industrial Supplies 28,Paint,Germany,Bavaria,Munich,Net 15,5,4.6,Inactive,2026-06-30,2026-06-30
+SUP0029,Tokyo Industrial Supplies 29,Electronics,Japan,Tokyo,Tokyo,Net 30,30,4.1,Active,2026-06-30,2026-06-30
+SUP0030,Tokyo Industrial Supplies 30,Castings,Japan,Tokyo,Tokyo,Net 15,45,4.7,Inactive,2026-06-30,2026-06-30
+SUP0031,Tokyo Industrial Supplies 31,Chemicals,Japan,Tokyo,Tokyo,Net 45,10,4.5,Active,2026-06-30,2026-06-30
+SUP0032,Columbus Industrial Supplies 32,Steel,USA,Ohio,Columbus,Net 15,40,4.8,Active,2026-06-30,2026-06-30
+SUP0033,Tokyo Industrial Supplies 33,Bearings,Japan,Tokyo,Tokyo,Net 60,5,4.6,Active,2026-06-30,2026-06-30
+SUP0034,Munich Industrial Supplies 34,Paint,Germany,Bavaria,Munich,Net 30,13,4.9,Active,2026-06-30,2026-06-30
+SUP0035,Shenzhen Industrial Supplies 35,Castings,China,Guangdong,Shenzhen,Net 45,38,4.9,Active,2026-06-30,2026-06-30
+SUP0036,Munich Industrial Supplies 36,Steel,Germany,Bavaria,Munich,Net 30,15,3.6,Active,2026-06-30,2026-06-30
+SUP0037,Columbus Industrial Supplies 37,Packaging,USA,Ohio,Columbus,Net 45,7,4.2,Active,2026-06-30,2026-06-30
+SUP0038,Munich Industrial Supplies 38,Logistics,Germany,Bavaria,Munich,Advance,10,3.2,Active,2026-06-30,2026-06-30
+SUP0039,Ahmedabad Industrial Supplies 39,Steel,India,Gujarat,Ahmedabad,Net 60,10,4.7,Active,2026-06-30,2026-06-30
+SUP0040,Munich Industrial Supplies 40,Logistics,Germany,Bavaria,Munich,Net 45,22,3.9,Active,2026-06-30,2026-06-30
+SUP0041,Columbus Industrial Supplies 41,Fasteners,USA,Ohio,Columbus,Net 60,33,4.2,Active,2026-06-30,2026-06-30
+SUP0042,Tokyo Industrial Supplies 42,Packaging,Japan,Tokyo,Tokyo,Net 45,29,4.0,Active,2026-06-30,2026-06-30
+SUP0043,Shenzhen Industrial Supplies 43,Bearings,China,Guangdong,Shenzhen,Net 15,21,4.3,Active,2026-06-30,2026-06-30
+SUP0044,Ahmedabad Industrial Supplies 44,Chemicals,India,Gujarat,Ahmedabad,Net 15,15,3.4,Active,2026-06-30,2026-06-30
+SUP0045,Munich Industrial Supplies 45,Castings,Germany,Bavaria,Munich,Net 15,33,3.8,Active,2026-06-30,2026-06-30
+SUP0046,Tokyo Industrial Supplies 46,Rubber,Japan,Tokyo,Tokyo,Net 45,25,4.9,Active,2026-06-30,2026-06-30
+SUP0047,Munich Industrial Supplies 47,Paint,Germany,Bavaria,Munich,Net 60,8,5.0,Active,2026-06-30,2026-06-30
+SUP0048,Munich Industrial Supplies 48,Castings,Germany,Bavaria,Munich,Net 30,26,3.2,Active,2026-06-30,2026-06-30
+SUP0049,Munich Industrial Supplies 49,Packaging,Germany,Bavaria,Munich,Net 15,39,4.1,Active,2026-06-30,2026-06-30
+SUP0050,Tokyo Industrial Supplies 50,Steel,Japan,Tokyo,Tokyo,Advance,34,4.9,Active,2026-06-30,2026-06-30
+SUP0051,Columbus Industrial Supplies 51,Packaging,USA,Ohio,Columbus,Advance,29,4.0,Active,2026-06-30,2026-06-30
+SUP0052,Columbus Industrial Supplies 52,Paint,USA,Ohio,Columbus,Net 30,10,3.7,Active,2026-06-30,2026-06-30
+SUP0053,Columbus Industrial Supplies 53,Bearings,USA,Ohio,Columbus,Net 15,6,3.4,Active,2026-06-30,2026-06-30
+SUP0054,Munich Industrial Supplies 54,Fasteners,Germany,Bavaria,Munich,Net 15,23,4.1,Active,2026-06-30,2026-06-30
+SUP0055,Tokyo Industrial Supplies 55,Electronics,Japan,Tokyo,Tokyo,Net 15,37,4.5,Active,2026-06-30,2026-06-30
+SUP0056,Shenzhen Industrial Supplies 56,Chemicals,China,Guangdong,Shenzhen,Net 45,6,4.4,Active,2026-06-30,2026-06-30
+SUP0057,Columbus Industrial Supplies 57,Chemicals,USA,Ohio,Columbus,Net 30,36,5.0,Active,2026-06-30,2026-06-30
+SUP0058,Columbus Industrial Supplies 58,Paint,USA,Ohio,Columbus,Net 60,11,4.9,Active,2026-06-30,2026-06-30
+SUP0059,Shenzhen Industrial Supplies 59,Paint,China,Guangdong,Shenzhen,Net 30,34,4.2,Active,2026-06-30,2026-06-30
+SUP0060,Shenzhen Industrial Supplies 60,Fasteners,China,Guangdong,Shenzhen,Net 30,31,4.4,Active,2026-06-30,2026-06-30
+SUP0061,Pune Industrial Supplies 61,Rubber,India,Maharashtra,Pune,Advance,36,4.8,Active,2026-06-30,2026-06-30
+SUP0062,Munich Industrial Supplies 62,Logistics,Germany,Bavaria,Munich,Advance,36,4.3,Active,2026-06-30,2026-06-30
+SUP0063,Tokyo Industrial Supplies 63,Paint,Japan,Tokyo,Tokyo,Advance,35,3.3,Active,2026-06-30,2026-06-30
+SUP0064,Tokyo Industrial Supplies 64,Chemicals,Japan,Tokyo,Tokyo,Net 45,28,3.2,Active,2026-06-30,2026-06-30
+SUP0065,Bengaluru Industrial Supplies 65,Castings,India,Karnataka,Bengaluru,Net 30,39,3.4,Active,2026-06-30,2026-06-30
+SUP0066,Shenzhen Industrial Supplies 66,Bearings,China,Guangdong,Shenzhen,Net 30,29,4.6,Active,2026-06-30,2026-06-30
+SUP0067,Munich Industrial Supplies 67,Paint,Germany,Bavaria,Munich,Net 60,35,4.0,Active,2026-06-30,2026-06-30
+SUP0068,Columbus Industrial Supplies 68,Chemicals,USA,Ohio,Columbus,Net 60,22,3.6,Active,2026-06-30,2026-06-30
+SUP0069,Columbus Industrial Supplies 69,Fasteners,USA,Ohio,Columbus,Net 15,11,3.8,Active,2026-06-30,2026-06-30
+SUP0070,Tokyo Industrial Supplies 70,Rubber,Japan,Tokyo,Tokyo,Net 45,30,4.9,Active,2026-06-30,2026-06-30
+SUP0071,Tokyo Industrial Supplies 71,Chemicals,Japan,Tokyo,Tokyo,Net 45,34,4.1,Active,2026-06-30,2026-06-30
+SUP0072,Munich Industrial Supplies 72,Logistics,Germany,Bavaria,Munich,Net 30,23,4.6,Active,2026-06-30,2026-06-30
+SUP0073,Munich Industrial Supplies 73,Logistics,Germany,Bavaria,Munich,Advance,14,4.1,Active,2026-06-30,2026-06-30
+SUP0074,Tokyo Industrial Supplies 74,Logistics,Japan,Tokyo,Tokyo,Net 45,42,3.4,Active,2026-06-30,2026-06-30
+SUP0075,Bengaluru Industrial Supplies 75,Electronics,India,Karnataka,Bengaluru,Net 45,12,3.4,Active,2026-06-30,2026-06-30
+SUP0076,Tokyo Industrial Supplies 76,Castings,Japan,Tokyo,Tokyo,Net 15,29,4.6,Active,2026-06-30,2026-06-30
+SUP0077,Chennai Industrial Supplies 77,Steel,India,Tamil Nadu,Chennai,Net 45,43,4.4,Active,2026-06-30,2026-06-30
+SUP0078,Chennai Industrial Supplies 78,Fasteners,India,Tamil Nadu,Chennai,Net 45,13,4.2,Active,2026-06-30,2026-06-30
+SUP0079,Columbus Industrial Supplies 79,Rubber,USA,Ohio,Columbus,Net 45,25,3.0,Active,2026-06-30,2026-06-30
+SUP0080,Tokyo Industrial Supplies 80,Rubber,Japan,Tokyo,Tokyo,Advance,5,4.8,Active,2026-06-30,2026-06-30
+SUP0081,Shenzhen Industrial Supplies 81,Logistics,China,Guangdong,Shenzhen,Net 30,28,3.9,Active,2026-06-30,2026-06-30
+SUP0082,Columbus Industrial Supplies 82,Steel,USA,Ohio,Columbus,Net 15,36,3.8,Active,2026-06-30,2026-06-30
+SUP0083,Shenzhen Industrial Supplies 83,Rubber,China,Guangdong,Shenzhen,Net 60,42,4.4,Active,2026-06-30,2026-06-30
+SUP0084,Munich Industrial Supplies 84,Electronics,Germany,Bavaria,Munich,Advance,13,4.2,Active,2026-06-30,2026-06-30
+SUP0085,Shenzhen Industrial Supplies 85,Bearings,China,Guangdong,Shenzhen,Net 45,44,4.8,Active,2026-06-30,2026-06-30
+SUP0086,Shenzhen Industrial Supplies 86,Chemicals,China,Guangdong,Shenzhen,Advance,38,4.1,Inactive,2026-06-30,2026-06-30
+SUP0087,Columbus Industrial Supplies 87,Packaging,USA,Ohio,Columbus,Net 15,44,5.0,Active,2026-06-30,2026-06-30
+SUP0088,Columbus Industrial Supplies 88,Rubber,USA,Ohio,Columbus,Net 15,35,3.8,Active,2026-06-30,2026-06-30
+SUP0089,Columbus Industrial Supplies 89,Steel,USA,Ohio,Columbus,Net 30,21,3.6,Active,2026-06-30,2026-06-30
+SUP0090,Ahmedabad Industrial Supplies 90,Electronics,India,Gujarat,Ahmedabad,Advance,43,3.9,Active,2026-06-30,2026-06-30
+SUP0091,Columbus Industrial Supplies 91,Paint,USA,Ohio,Columbus,Net 60,23,3.7,Active,2026-06-30,2026-06-30
+SUP0092,Columbus Industrial Supplies 92,Castings,USA,Ohio,Columbus,Net 45,29,4.3,Active,2026-06-30,2026-06-30
+SUP0093,Munich Industrial Supplies 93,Steel,Germany,Bavaria,Munich,Net 30,45,3.9,Active,2026-06-30,2026-06-30
+SUP0094,Columbus Industrial Supplies 94,Bearings,USA,Ohio,Columbus,Net 60,33,3.8,Active,2026-06-30,2026-06-30
+SUP0095,Tokyo Industrial Supplies 95,Rubber,Japan,Tokyo,Tokyo,Net 60,32,4.4,Active,2026-06-30,2026-06-30
+SUP0096,Chennai Industrial Supplies 96,Paint,India,Tamil Nadu,Chennai,Net 15,43,3.1,Inactive,2026-06-30,2026-06-30
+SUP0097,Munich Industrial Supplies 97,Castings,Germany,Bavaria,Munich,Advance,28,3.8,Active,2026-06-30,2026-06-30
+SUP0098,Shenzhen Industrial Supplies 98,Fasteners,China,Guangdong,Shenzhen,Advance,5,4.1,Active,2026-06-30,2026-06-30
+SUP0099,Pune Industrial Supplies 99,Castings,India,Maharashtra,Pune,Net 45,22,3.9,Active,2026-06-30,2026-06-30
+SUP0100,Columbus Industrial Supplies 100,Bearings,USA,Ohio,Columbus,Advance,8,3.2,Active,2026-06-30,2026-06-30
