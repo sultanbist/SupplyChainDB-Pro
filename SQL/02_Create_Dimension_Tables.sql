@@ -66,6 +66,16 @@ CREATE TABLE dim.DimWarehouse
     ModifiedDate DATETIME2 NULL
 );
 
+CREATE TABLE dim.DimMovementType 
+( MovementTypeKey INT IDENTITY(1,1) PRIMARY KEY, 
+MovementTypeCode VARCHAR(20) NOT NULL, 
+MovementTypeName VARCHAR(50) NOT NULL, 
+MovementCategory VARCHAR(30) NOT NULL, 
+MovementDirection VARCHAR(10) NOT NULL, 
+CreatedDate DATETIME2 NOT NULL DEFAULT GETDATE(), 
+ModifiedDate DATETIME2 NULL, 
+CONSTRAINT UQ_DimMovementType_Code UNIQUE (MovementTypeCode) );
+
 CREATE TABLE dim.DimEmployee
 (
     EmployeeKey INT IDENTITY(1,1) PRIMARY KEY,
