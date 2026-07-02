@@ -4,7 +4,7 @@ Load Customer Master into SQL Server
 Author : Sultan Singh
 Project : SupplyChainDB-Pro
 """
-
+import bootstrap
 from pathlib import Path
 from datetime import datetime
 

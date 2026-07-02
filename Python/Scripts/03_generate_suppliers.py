@@ -4,7 +4,7 @@ Generate Supplier Master Data
 Author: Sultan Singh
 Project: SupplyChainDB-Pro
 """
-
+import bootstrap
 import random
 from datetime import datetime
 from pathlib import Path
