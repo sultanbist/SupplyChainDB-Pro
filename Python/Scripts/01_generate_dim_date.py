@@ -54,6 +54,11 @@ df = pd.DataFrame(records)
 # Export CSV
 # ---------------------------------------------------------
 
+import os
+
+# Ensure output directory exists
+os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+
 df.to_csv(OUTPUT_FILE, index=False)
 
 print("--------------------------------------------")

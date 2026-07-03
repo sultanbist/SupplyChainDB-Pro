@@ -1,0 +1,26 @@
+EmployeeCode,EmployeeName,Department,Designation
+EMP001,Suresh Mehta,Logistics,Dispatch Executive
+EMP002,Deepa Chopra,Finance,Accounts Officer
+EMP003,Arjun Iyer,Quality,Quality Inspector
+EMP004,Deepa Iyer,Quality,QA Executive
+EMP005,Manish Mehta,Procurement,Senior Buyer
+EMP006,Kavita Gupta,Warehouse,Store Officer
+EMP007,Ritu Joshi,Operations,Operations Executive
+EMP008,Deepa Patel,Procurement,Senior Buyer
+EMP009,Rohit Mehta,Quality,Quality Inspector
+EMP010,Nitin Gupta,Logistics,Dispatch Executive
+EMP011,Aditya Kapoor,Quality,Quality Inspector
+EMP012,Alok Reddy,Sales,Sales Executive
+EMP013,Komal Gupta,Finance,Finance Executive
+EMP014,Vikram Joshi,Sales,Sales Executive
+EMP015,Ritu Verma,Warehouse,Inventory Executive
+EMP016,Ritu Singh,Logistics,Dispatch Executive
+EMP017,Kavita Chopra,Quality,Quality Inspector
+EMP018,Divya Iyer,Logistics,Logistics Coordinator
+EMP019,Nitin Patel,Warehouse,Store Officer
+EMP020,Manish Iyer,Procurement,Buyer
+EMP021,Yash Joshi,Logistics,Dispatch Executive
+EMP022,Kavita Kulkarni,Warehouse,Warehouse Manager
+EMP023,Kavita Malhotra,Sales,Area Sales Manager
+EMP024,Karan Reddy,Logistics,Dispatch Executive
+EMP025,Deepa Joshi,Procurement,Buyer
