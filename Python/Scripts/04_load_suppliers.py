@@ -1,9 +1,10 @@
 """
-Load Supplier Master into SQL Server
+Load Supplier Master into SQL Server (Stage -> MERGE -> Dimension)
 
-Author : Sultan Singh
+Author  : Sultan Singh
 Project : SupplyChainDB-Pro
 """
+
 import bootstrap
 from pathlib import Path
 from datetime import datetime
@@ -39,53 +40,75 @@ def main():
 
     try:
 
-        # ------------------------------
-        # Read CSV
-        # ------------------------------
+        # --------------------------------------------------
+        # Validate Input File
+        # --------------------------------------------------
 
         if not CSV_FILE.exists():
-            raise FileNotFoundError(f"{CSV_FILE} not found.")
+            raise FileNotFoundError(f"Input file not found: {CSV_FILE}")
 
         df = pd.read_csv(CSV_FILE)
 
         print(f"Rows Read : {len(df)}")
 
-        # ------------------------------
+        if df.empty:
+            raise ValueError("Supplier CSV is empty.")
+
+        # --------------------------------------------------
         # Database Connection
-        # ------------------------------
+        # --------------------------------------------------
 
         engine = get_engine()
 
         with engine.begin() as connection:
 
-            # Initial Load
-            connection.execute(text("DELETE FROM dim.DimSupplier"))
+            # ----------------------------------------------
+            # Clear staging table
+            # ----------------------------------------------
+
+            connection.execute(text("TRUNCATE TABLE stage.SupplierStaging"))
+
+            # ----------------------------------------------
+            # Load staging table
+            # ----------------------------------------------
 
             df.to_sql(
-                "DimSupplier",
+                name="SupplierStaging",
                 con=connection,
-                schema="dim",
+                schema="stage",
                 if_exists="append",
                 index=False,
                 method="multi",
             )
 
+            print("✓ Loaded data into stage.SupplierStaging")
+
+            # ----------------------------------------------
+            # Execute MERGE Procedure
+            # ----------------------------------------------
+
+            connection.execute(
+                text("EXEC etl.usp_LoadDimSupplier")
+            )
+
+            print("✓ MERGE completed successfully")
+
         end_time = datetime.now()
 
         print()
         print("=" * 60)
-        print("ETL COMPLETED SUCCESSFULLY")
+        print("SUPPLIER ETL COMPLETED SUCCESSFULLY")
         print("=" * 60)
-        print(f"Rows Loaded : {len(df)}")
-        print(f"Start Time  : {start_time}")
-        print(f"End Time    : {end_time}")
-        print(f"Duration    : {end_time - start_time}")
+        print(f"Rows Processed : {len(df)}")
+        print(f"Start Time     : {start_time}")
+        print(f"End Time       : {end_time}")
+        print(f"Duration       : {end_time - start_time}")
 
     except Exception as ex:
 
         print()
         print("=" * 60)
-        print("ETL FAILED")
+        print("SUPPLIER ETL FAILED")
         print("=" * 60)
         print(ex)
 

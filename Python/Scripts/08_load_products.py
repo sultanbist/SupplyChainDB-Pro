@@ -1,37 +1,21 @@
 """
-Load Product Master into SQL Server
+Load Product Master into SQL Server (Stage -> MERGE -> Dimension)
 
-Author : Sultan Singh
+Author  : Sultan Singh
 Project : SupplyChainDB-Pro
 """
 
-
-# ==========================================================
-# Project Bootstrap
-# Makes the "Core" package available regardless of
-# where the script is executed from.
-# ==========================================================
-
-import sys
+import bootstrap
 from pathlib import Path
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
-
-# ==========================================================
-# Imports
-# ==========================================================
-
 from datetime import datetime
 
 import pandas as pd
 from sqlalchemy import text
 
-from Core.config import DATA_FOLDER
+
 from Core.database import get_engine
 from Core.logger import get_logger
+
 
 # ==========================================================
 # Logger
@@ -40,14 +24,21 @@ from Core.logger import get_logger
 logger = get_logger()
 
 # ==========================================================
-# File Paths
+# Project Paths
 # ==========================================================
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+DATA_FOLDER = PROJECT_ROOT / "Data"
 
 CSV_FILE = DATA_FOLDER / "Products.csv"
 
 
+# ==========================================================
+# Main
+# ==========================================================
+
 def main():
-    """Load Product Master data into DimProduct."""
 
     start_time = datetime.now()
 
@@ -62,7 +53,7 @@ def main():
         # --------------------------------------------------
 
         if not CSV_FILE.exists():
-            raise FileNotFoundError(f"{CSV_FILE} not found.")
+            raise FileNotFoundError(f"Input file not found: {CSV_FILE}")
 
         # --------------------------------------------------
         # Read CSV
@@ -72,48 +63,55 @@ def main():
 
         logger.info(f"Rows Read : {len(df)}")
 
+        if df.empty:
+            raise ValueError("Product CSV is empty.")
+
         # --------------------------------------------------
-        # Database Load
+        # Database Connection
         # --------------------------------------------------
 
         engine = get_engine()
 
         with engine.begin() as connection:
 
-            # Remove existing data
+            # Clear staging
             connection.execute(
-                text("DELETE FROM dim.DimProduct")
+                text("TRUNCATE TABLE stage.ProductStaging")
             )
 
-            # Reset identity
-            connection.execute(
-                text("DBCC CHECKIDENT ('dim.DimProduct', RESEED, 0)")
-            )
-
-            # Load Product Master
+            # Load staging
             df.to_sql(
-                "DimProduct",
+                name="ProductStaging",
                 con=connection,
-                schema="dim",
+                schema="stage",
                 if_exists="append",
                 index=False,
-                method="multi"
+                method="multi",
             )
+
+            logger.info("Loaded data into stage.ProductStaging")
+
+            # Execute MERGE
+            connection.execute(
+                text("EXEC etl.usp_LoadDimProduct")
+            )
+
+            logger.info("MERGE completed successfully")
 
         end_time = datetime.now()
 
         logger.info("=" * 60)
-        logger.info("ETL COMPLETED SUCCESSFULLY")
+        logger.info("PRODUCT ETL COMPLETED SUCCESSFULLY")
         logger.info("=" * 60)
-        logger.info(f"Rows Loaded : {len(df)}")
-        logger.info(f"Start Time  : {start_time}")
-        logger.info(f"End Time    : {end_time}")
-        logger.info(f"Duration    : {end_time - start_time}")
+        logger.info(f"Rows Processed : {len(df)}")
+        logger.info(f"Start Time     : {start_time}")
+        logger.info(f"End Time       : {end_time}")
+        logger.info(f"Duration       : {end_time - start_time}")
 
     except Exception as ex:
 
         logger.error("=" * 60)
-        logger.error("ETL FAILED")
+        logger.error("PRODUCT ETL FAILED")
         logger.error("=" * 60)
         logger.exception(ex)
 

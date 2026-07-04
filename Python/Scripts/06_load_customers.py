@@ -1,9 +1,10 @@
 """
-Load Customer Master into SQL Server
+Load Customer Master into SQL Server (Stage -> MERGE -> Dimension)
 
-Author : Sultan Singh
+Author  : Sultan Singh
 Project : SupplyChainDB-Pro
 """
+
 import bootstrap
 from pathlib import Path
 from datetime import datetime
@@ -11,18 +12,23 @@ from datetime import datetime
 import pandas as pd
 from sqlalchemy import text
 
-from db_connection import get_engine
+from Core.database import get_engine
+
 
 # ==========================================================
 # Project Paths
 # ==========================================================
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 DATA_FOLDER = PROJECT_ROOT / "Data"
 
 CSV_FILE = DATA_FOLDER / "Customers.csv"
 
+
+# ==========================================================
+# Main
+# ==========================================================
 
 def main():
 
@@ -35,11 +41,11 @@ def main():
     try:
 
         # --------------------------------------------------
-        # Verify Source File
+        # Validate Input File
         # --------------------------------------------------
 
         if not CSV_FILE.exists():
-            raise FileNotFoundError(f"{CSV_FILE} not found.")
+            raise FileNotFoundError(f"Input file not found: {CSV_FILE}")
 
         # --------------------------------------------------
         # Read CSV
@@ -49,6 +55,9 @@ def main():
 
         print(f"Rows Read : {len(df)}")
 
+        if df.empty:
+            raise ValueError("Customer CSV is empty.")
+
         # --------------------------------------------------
         # Database Connection
         # --------------------------------------------------
@@ -57,42 +66,55 @@ def main():
 
         with engine.begin() as connection:
 
-            # Remove Existing Records
+            # --------------------------------------------------
+            # Clear Staging Table
+            # --------------------------------------------------
+
             connection.execute(
-                text("DELETE FROM dim.DimCustomer")
+                text("TRUNCATE TABLE stage.CustomerStaging")
             )
 
-            # Reset Identity
-            connection.execute(
-                text("DBCC CHECKIDENT ('dim.DimCustomer', RESEED, 0)")
-            )
+            # --------------------------------------------------
+            # Load Stage Table
+            # --------------------------------------------------
 
-            # Load Data
             df.to_sql(
-                "DimCustomer",
+                name="CustomerStaging",
                 con=connection,
-                schema="dim",
+                schema="stage",
                 if_exists="append",
                 index=False,
-                method="multi"
+                method="multi",
             )
+
+            print("✓ Loaded data into stage.CustomerStaging")
+
+            # --------------------------------------------------
+            # Execute MERGE Stored Procedure
+            # --------------------------------------------------
+
+            connection.execute(
+                text("EXEC etl.usp_LoadDimCustomer")
+            )
+
+            print("✓ MERGE completed successfully")
 
         end_time = datetime.now()
 
         print()
         print("=" * 60)
-        print("ETL COMPLETED SUCCESSFULLY")
+        print("CUSTOMER ETL COMPLETED SUCCESSFULLY")
         print("=" * 60)
-        print(f"Rows Loaded : {len(df)}")
-        print(f"Start Time  : {start_time}")
-        print(f"End Time    : {end_time}")
-        print(f"Duration    : {end_time - start_time}")
+        print(f"Rows Processed : {len(df)}")
+        print(f"Start Time     : {start_time}")
+        print(f"End Time       : {end_time}")
+        print(f"Duration       : {end_time - start_time}")
 
     except Exception as ex:
 
         print()
         print("=" * 60)
-        print("ETL FAILED")
+        print("CUSTOMER ETL FAILED")
         print("=" * 60)
         print(ex)
 
