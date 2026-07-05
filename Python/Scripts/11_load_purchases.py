@@ -1,26 +1,26 @@
 """
 Load Purchase Transactions into SQL Server
 
-Author : Sultan Singh
+Author  : Sultan Singh
 Project : SupplyChainDB-Pro
+
+Loads:
+Purchases.csv
+    ↓
+fact.FactPurchase
 """
 
 # ==========================================================
 # Project Bootstrap
 # ==========================================================
 
-from pathlib import Path
-import sys
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
+import bootstrap
 
 # ==========================================================
 # Standard Library Imports
 # ==========================================================
 
+from pathlib import Path
 from datetime import datetime
 
 # ==========================================================
@@ -34,34 +34,34 @@ from sqlalchemy import text
 # Project Imports
 # ==========================================================
 
-from Core.config import DATA_FOLDER
 from Core.database import get_engine
 from Core.logger import get_logger
-
-# ==========================================================
-# Logger
-# ==========================================================
-
-logger = get_logger()
 
 # ==========================================================
 # Configuration
 # ==========================================================
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATA_FOLDER = PROJECT_ROOT / "Data"
+
 CSV_FILE = DATA_FOLDER / "Purchases.csv"
 
+logger = get_logger()
+
 # ==========================================================
-# Functions
+# Main Function
 # ==========================================================
 
 def load_purchases():
 
-    logger.info("Starting Purchase Transaction Load")
+    logger.info("=" * 60)
+    logger.info("PURCHASE TRANSACTION LOAD STARTED")
+    logger.info("=" * 60)
 
     start_time = datetime.now()
 
     # ------------------------------------------------------
-    # Read Purchase File
+    # Read Purchase CSV
     # ------------------------------------------------------
 
     df = pd.read_csv(CSV_FILE)
@@ -78,17 +78,16 @@ def load_purchases():
 
         product_lookup = pd.read_sql(
             text("""
-                SELECT ProductKey,
-                       ProductCode
+                SELECT ProductKey, ProductCode
                 FROM dim.DimProduct
             """),
-            conn
+            conn,
         )
 
         product_lookup = dict(
             zip(
                 product_lookup["ProductCode"],
-                product_lookup["ProductKey"]
+                product_lookup["ProductKey"],
             )
         )
 
@@ -98,17 +97,16 @@ def load_purchases():
 
         supplier_lookup = pd.read_sql(
             text("""
-                SELECT SupplierKey,
-                       SupplierCode
+                SELECT SupplierKey, SupplierCode
                 FROM dim.DimSupplier
             """),
-            conn
+            conn,
         )
 
         supplier_lookup = dict(
             zip(
                 supplier_lookup["SupplierCode"],
-                supplier_lookup["SupplierKey"]
+                supplier_lookup["SupplierKey"],
             )
         )
 
@@ -118,17 +116,16 @@ def load_purchases():
 
         warehouse_lookup = pd.read_sql(
             text("""
-                SELECT WarehouseKey,
-                       WarehouseCode
+                SELECT WarehouseKey, WarehouseCode
                 FROM dim.DimWarehouse
             """),
-            conn
+            conn,
         )
 
         warehouse_lookup = dict(
             zip(
                 warehouse_lookup["WarehouseCode"],
-                warehouse_lookup["WarehouseKey"]
+                warehouse_lookup["WarehouseKey"],
             )
         )
 
@@ -138,11 +135,10 @@ def load_purchases():
 
         date_lookup = pd.read_sql(
             text("""
-                SELECT DateKey,
-                       FullDate
+                SELECT DateKey, FullDate
                 FROM dim.DimDate
             """),
-            conn
+            conn,
         )
 
         date_lookup["FullDate"] = pd.to_datetime(
@@ -152,7 +148,7 @@ def load_purchases():
         date_lookup = dict(
             zip(
                 date_lookup["FullDate"],
-                date_lookup["DateKey"]
+                date_lookup["DateKey"],
             )
         )
 
@@ -160,7 +156,9 @@ def load_purchases():
         # Map Business Keys
         # --------------------------------------------------
 
-        df["PurchaseDate"] = pd.to_datetime(df["PurchaseDate"]).dt.date
+        df["PurchaseDate"] = pd.to_datetime(
+            df["PurchaseDate"]
+        ).dt.date
 
         df["DateKey"] = df["PurchaseDate"].map(date_lookup)
         df["ProductKey"] = df["ProductCode"].map(product_lookup)
@@ -168,7 +166,7 @@ def load_purchases():
         df["WarehouseKey"] = df["WarehouseCode"].map(warehouse_lookup)
 
         # --------------------------------------------------
-        # Validate Keys
+        # Validate Dimension Keys
         # --------------------------------------------------
 
         logger.info(f"Missing DateKey      : {df['DateKey'].isna().sum()}")
@@ -181,7 +179,7 @@ def load_purchases():
                 "DateKey",
                 "ProductKey",
                 "SupplierKey",
-                "WarehouseKey"
+                "WarehouseKey",
             ]
         )
 
@@ -218,34 +216,38 @@ def load_purchases():
                 "RejectedQty",
                 "UnitCost",
                 "PurchaseAmount",
-                "CreatedDate"
+                "CreatedDate",
             ]
-        ].rename(columns={
-            "PurchaseNumber": "PurchaseOrderNumber",
-            "OrderedQuantity": "OrderedQty",
-            "ReceivedQuantity": "ReceivedQty"
-        })
+        ].rename(
+            columns={
+                "PurchaseNumber": "PurchaseOrderNumber",
+                "OrderedQuantity": "OrderedQty",
+                "ReceivedQuantity": "ReceivedQty",
+            }
+        )
 
         for col in [
             "DateKey",
             "ProductKey",
             "SupplierKey",
             "WarehouseKey",
-            "EmployeeKey"
+            "EmployeeKey",
         ]:
             df[col] = df[col].astype(int)
 
-        logger.info("Final DataFrame columns:")
-        logger.info(list(df.columns))
-        logger.info(f"Final record count : {len(df)}")
+        logger.info(f"Valid purchase records : {len(df)}")
 
         # --------------------------------------------------
         # Load Fact Table
         # --------------------------------------------------
 
+        logger.info("Clearing fact.FactPurchase...")
+
         conn.execute(
             text("TRUNCATE TABLE fact.FactPurchase")
         )
+
+        logger.info("Loading fact.FactPurchase...")
 
         try:
             df.to_sql(
@@ -253,19 +255,24 @@ def load_purchases():
                 con=conn,
                 schema="fact",
                 if_exists="append",
-                index=False
+                index=False,
+                chunksize=1000,
             )
 
             logger.info(f"Loaded {len(df)} purchase records.")
 
-        except Exception as e:
-            logger.error("Purchase load failed")
-            logger.error(str(e))
-            raise
+        except Exception as ex:
+            logger.exception("Purchase load failed.")
+            raise ex
 
     elapsed = datetime.now() - start_time
 
-    logger.info(f"Completed in {elapsed}")
+    logger.info("=" * 60)
+    logger.info("PURCHASE TRANSACTION LOAD COMPLETED")
+    logger.info(f"Records Processed : {len(df)}")
+    logger.info(f"Elapsed Time      : {elapsed}")
+    logger.info("=" * 60)
+
 
 # ==========================================================
 # Entry Point

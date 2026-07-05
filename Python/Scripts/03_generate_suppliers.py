@@ -11,6 +11,15 @@ from pathlib import Path
 import pandas as pd
 
 # -----------------------------
+# Project Paths
+# -----------------------------
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATA_FOLDER = PROJECT_ROOT / "Data"
+
+DATA_FOLDER.mkdir(exist_ok=True)
+
+# -----------------------------
 # Configuration
 # -----------------------------
 
@@ -126,17 +135,7 @@ df = pd.DataFrame(suppliers)
 # Save CSV
 # -----------------------------
 
-# Project root
-project_root = Path(__file__).resolve().parent.parent
-
-# Data folder
-data_folder = project_root / "Data"
-
-# Create Data folder if it doesn't exist
-data_folder.mkdir(exist_ok=True)
-
-# Output file
-output_path = data_folder / "Suppliers.csv"
+output_path = DATA_FOLDER / "Suppliers.csv"
 
 df.to_csv(output_path, index=False)
 

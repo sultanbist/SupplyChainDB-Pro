@@ -1,68 +1,114 @@
+"""
+Generate Date Dimension
+
+Author  : Sultan Singh
+Project : SupplyChainDB-Pro
+"""
+
+# ==========================================================
+# Project Bootstrap
+# ==========================================================
+
 import bootstrap
+
+# ==========================================================
+# Standard Library Imports
+# ==========================================================
+
+from pathlib import Path
 from datetime import datetime
+import os
+
+# ==========================================================
+# Third-Party Imports
+# ==========================================================
+
 import pandas as pd
 
-# ---------------------------------------------------------
+# ==========================================================
 # Configuration
-# ---------------------------------------------------------
+# ==========================================================
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATA_FOLDER = PROJECT_ROOT / "Data"
+
+OUTPUT_FILE = DATA_FOLDER / "DimDate.csv"
 
 START_DATE = "2024-01-01"
 END_DATE = "2028-12-31"
 
-from pathlib import Path
+# ==========================================================
+# Main Function
+# ==========================================================
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-OUTPUT_FILE = PROJECT_ROOT / "Data" / "DimDate.csv"
+def generate_dim_date():
 
-# ---------------------------------------------------------
-# Generate Date Range
-# ---------------------------------------------------------
+    start_time = datetime.now()
 
-dates = pd.date_range(start=START_DATE, end=END_DATE)
+    # ------------------------------------------------------
+    # Generate Date Range
+    # ------------------------------------------------------
 
-records = []
+    dates = pd.date_range(
+        start=START_DATE,
+        end=END_DATE
+    )
 
-for date in dates:
+    records = []
 
-    records.append({
+    for date in dates:
 
-        "DateKey": int(date.strftime("%Y%m%d")),
-        "FullDate": date.strftime("%Y-%m-%d"),
+        records.append({
 
-        "Day": date.day,
-        "Month": date.month,
-        "MonthName": date.strftime("%B"),
+            "DateKey": int(date.strftime("%Y%m%d")),
+            "FullDate": date.strftime("%Y-%m-%d"),
 
-        "Quarter": date.quarter,
-        "Year": date.year,
+            "Day": date.day,
+            "Month": date.month,
+            "MonthName": date.strftime("%B"),
 
-        "DayOfWeek": date.isoweekday(),
-        "WeekdayName": date.strftime("%A"),
-        "WeekOfYear": date.isocalendar().week,
+            "Quarter": date.quarter,
+            "Year": date.year,
 
-        "IsWeekend": 1 if date.weekday() >= 5 else 0
+            "DayOfWeek": date.isoweekday(),
+            "WeekdayName": date.strftime("%A"),
+            "WeekOfYear": date.isocalendar().week,
 
-    })
+            "IsWeekend": 1 if date.weekday() >= 5 else 0
 
-# ---------------------------------------------------------
-# Create DataFrame
-# ---------------------------------------------------------
+        })
 
-df = pd.DataFrame(records)
+    # ------------------------------------------------------
+    # Create DataFrame
+    # ------------------------------------------------------
 
-# ---------------------------------------------------------
-# Export CSV
-# ---------------------------------------------------------
+    df = pd.DataFrame(records)
 
-import os
+    # ------------------------------------------------------
+    # Export CSV
+    # ------------------------------------------------------
 
-# Ensure output directory exists
-os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+    os.makedirs(DATA_FOLDER, exist_ok=True)
 
-df.to_csv(OUTPUT_FILE, index=False)
+    df.to_csv(
+        OUTPUT_FILE,
+        index=False
+    )
 
-print("--------------------------------------------")
-print("DimDate generated successfully!")
-print(f"Rows created : {len(df)}")
-print(f"Output file  : {OUTPUT_FILE}")
-print("--------------------------------------------")
+    elapsed = datetime.now() - start_time
+
+    print("-" * 60)
+    print("DATE DIMENSION GENERATED")
+    print("-" * 60)
+    print(f"Rows created : {len(df)}")
+    print(f"Output file  : {OUTPUT_FILE}")
+    print(f"Elapsed Time : {elapsed}")
+    print("-" * 60)
+
+
+# ==========================================================
+# Entry Point
+# ==========================================================
+
+if __name__ == "__main__":
+    generate_dim_date()

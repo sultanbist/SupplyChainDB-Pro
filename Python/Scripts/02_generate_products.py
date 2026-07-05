@@ -6,6 +6,7 @@ Purpose : Generate Product Master Data
 Author  : Sultan Singh
 ==============================================================
 """
+
 import bootstrap
 import pandas as pd
 from pathlib import Path
@@ -15,7 +16,8 @@ from datetime import datetime
 # Project Paths
 # ---------------------------------------------------------
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
 DATA_FOLDER = PROJECT_ROOT / "Data"
 DATA_FOLDER.mkdir(exist_ok=True)
 
@@ -98,8 +100,6 @@ df = pd.DataFrame(
     ]
 )
 
-# Warehouse metadata
-
 df["CreatedDate"] = datetime.now().strftime("%Y-%m-%d")
 df["ModifiedDate"] = datetime.now().strftime("%Y-%m-%d")
 
@@ -121,9 +121,9 @@ df.to_csv(OUTPUT_FILE, index=False)
 # Summary
 # ---------------------------------------------------------
 
-print("="*55)
-print("Product Master Generated Successfully")
-print("="*55)
+print("=" * 55)
+print("PRODUCT MASTER GENERATED")
+print("=" * 55)
 print(f"Total Products : {len(df)}")
 print(f"Output File    : {OUTPUT_FILE}")
-print("="*55)
+print("=" * 55)

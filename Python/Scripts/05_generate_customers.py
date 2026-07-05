@@ -5,6 +5,7 @@ Author : Sultan Singh
 Project : SupplyChainDB-Pro
 """
 
+import bootstrap
 import random
 from datetime import datetime
 from pathlib import Path
@@ -15,7 +16,7 @@ import pandas as pd
 # Project Paths
 # ==========================================================
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 DATA_FOLDER = PROJECT_ROOT / "Data"
 DATA_FOLDER.mkdir(exist_ok=True)

@@ -1,26 +1,26 @@
 """
 Load Inventory Snapshot into SQL Server
 
-Author : Sultan Singh
+Author  : Sultan Singh
 Project : SupplyChainDB-Pro
+
+Loads:
+Inventory.csv
+    ↓
+FactInventorySnapshot
 """
 
 # ==========================================================
 # Project Bootstrap
 # ==========================================================
 
-from pathlib import Path
-import sys
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
+import bootstrap
 
 # ==========================================================
 # Standard Library Imports
 # ==========================================================
 
+from pathlib import Path
 from datetime import datetime
 
 # ==========================================================
@@ -34,33 +34,36 @@ from sqlalchemy import text
 # Project Imports
 # ==========================================================
 
-from Core.config import DATA_FOLDER
 from Core.database import get_engine
 from Core.logger import get_logger
-
-# ==========================================================
-# Logger
-# ==========================================================
-
-logger = get_logger()
 
 # ==========================================================
 # Configuration
 # ==========================================================
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATA_FOLDER = PROJECT_ROOT / "Data"
+
 CSV_FILE = DATA_FOLDER / "Inventory.csv"
 
+logger = get_logger()
+
 # ==========================================================
-# Functions
+# Main Function
 # ==========================================================
 
 def load_inventory():
 
-    logger.info("Starting Inventory Snapshot Load")
+    logger.info("=" * 60)
+    logger.info("INVENTORY SNAPSHOT LOAD STARTED")
+    logger.info("=" * 60)
 
     start_time = datetime.now()
 
-    # Read Inventory File
+    # ------------------------------------------------------
+    # Read Inventory CSV
+    # ------------------------------------------------------
+
     df = pd.read_csv(CSV_FILE)
 
     logger.info(f"Inventory records found : {len(df)}")
@@ -69,61 +72,80 @@ def load_inventory():
 
     with engine.begin() as conn:
 
+        # --------------------------------------------------
         # Product Lookup
+        # --------------------------------------------------
+
         product_lookup = pd.read_sql(
             text("""
-                SELECT ProductKey,
-                       ProductCode
+                SELECT
+                    ProductKey,
+                    ProductCode
                 FROM dim.DimProduct
             """),
-            conn
+            conn,
         )
 
         product_lookup = dict(
             zip(
                 product_lookup["ProductCode"],
-                product_lookup["ProductKey"]
+                product_lookup["ProductKey"],
             )
         )
 
+        # --------------------------------------------------
         # Warehouse Lookup
+        # --------------------------------------------------
+
         warehouse_lookup = pd.read_sql(
             text("""
-                SELECT WarehouseKey,
-                       WarehouseCode
+                SELECT
+                    WarehouseKey,
+                    WarehouseCode
                 FROM dim.DimWarehouse
             """),
-            conn
+            conn,
         )
 
         warehouse_lookup = dict(
             zip(
                 warehouse_lookup["WarehouseCode"],
-                warehouse_lookup["WarehouseKey"]
+                warehouse_lookup["WarehouseKey"],
             )
         )
 
+        # --------------------------------------------------
         # Map Business Keys
+        # --------------------------------------------------
+
         df["ProductKey"] = df["ProductCode"].map(product_lookup)
         df["WarehouseKey"] = df["WarehouseCode"].map(warehouse_lookup)
 
+        # --------------------------------------------------
         # Remove Invalid Records
+        # --------------------------------------------------
+
         invalid_records = df[
-            df["ProductKey"].isna() |
-            df["WarehouseKey"].isna()
+            df["ProductKey"].isna()
+            | df["WarehouseKey"].isna()
         ]
 
         if not invalid_records.empty:
-            logger.warning(f"Skipped {len(invalid_records)} invalid records.")
+            logger.warning(
+                f"Skipped {len(invalid_records)} inventory records due to missing dimension keys."
+            )
 
         df = df.dropna(
             subset=[
                 "ProductKey",
-                "WarehouseKey"
+                "WarehouseKey",
             ]
         )
 
+        # --------------------------------------------------
         # Prepare Final Dataset
+        # --------------------------------------------------
+
         df = df[
             [
                 "ProductKey",
@@ -134,24 +156,33 @@ def load_inventory():
                 "SafetyStock",
                 "ReorderLevel",
                 "UnitCost",
-                "InventoryValue"
+                "InventoryValue",
             ]
-        ]
+        ].copy()
 
         df.rename(
             columns={
                 "LastStockUpdate": "SnapshotDate"
             },
-            inplace=True
+            inplace=True,
         )
 
         df["ProductKey"] = df["ProductKey"].astype(int)
         df["WarehouseKey"] = df["WarehouseKey"].astype(int)
 
+        logger.info(f"Valid inventory records : {len(df)}")
+
+        # --------------------------------------------------
         # Load Fact Table
+        # --------------------------------------------------
+
+        logger.info("Clearing fact.FactInventorySnapshot...")
+
         conn.execute(
             text("TRUNCATE TABLE fact.FactInventorySnapshot")
         )
+
+        logger.info("Loading fact.FactInventorySnapshot...")
 
         df.to_sql(
             name="FactInventorySnapshot",
@@ -159,14 +190,17 @@ def load_inventory():
             schema="fact",
             if_exists="append",
             index=False,
-            method="multi",
-            chunksize=1000
+            chunksize=1000,
         )
 
     elapsed = datetime.now() - start_time
 
-    logger.info(f"Loaded {len(df)} inventory records.")
-    logger.info(f"Completed in {elapsed}")
+    logger.info("=" * 60)
+    logger.info("INVENTORY SNAPSHOT LOAD COMPLETED")
+    logger.info(f"Records Processed : {len(df)}")
+    logger.info(f"Elapsed Time      : {elapsed}")
+    logger.info("=" * 60)
+
 
 # ==========================================================
 # Entry Point

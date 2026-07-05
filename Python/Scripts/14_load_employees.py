@@ -1,26 +1,30 @@
 """
 Load Employee Master Data into SQL Server
 
-Author : Sultan Singh
+Author  : Sultan Singh
 Project : SupplyChainDB-Pro
+
+Loads:
+CSV
+    ↓
+Stage.EmployeeStaging
+    ↓
+etl.usp_LoadDimEmployee (MERGE)
+    ↓
+dim.DimEmployee
 """
 
 # ==========================================================
 # Project Bootstrap
 # ==========================================================
 
-from pathlib import Path
-import sys
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
+import bootstrap
 
 # ==========================================================
 # Standard Library Imports
 # ==========================================================
 
+from pathlib import Path
 from datetime import datetime
 
 # ==========================================================
@@ -34,102 +38,110 @@ from sqlalchemy import text
 # Project Imports
 # ==========================================================
 
-from Core.config import DATA_FOLDER
 from Core.database import get_engine
 from Core.logger import get_logger
-
-# ==========================================================
-# Logger
-# ==========================================================
-
-logger = get_logger()
 
 # ==========================================================
 # Configuration
 # ==========================================================
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATA_FOLDER = PROJECT_ROOT / "Data"
+
 CSV_FILE = DATA_FOLDER / "Employees.csv"
 
+logger = get_logger()
+
 # ==========================================================
-# Functions
+# Main Function
 # ==========================================================
 
 def load_employees():
 
-    logger.info("Starting Employee Master Load")
+    logger.info("=" * 60)
+    logger.info("EMPLOYEE MASTER LOAD STARTED")
+    logger.info("=" * 60)
 
     start_time = datetime.now()
 
     # ------------------------------------------------------
-    # Read Employee File
+    # Read CSV
     # ------------------------------------------------------
 
     df = pd.read_csv(CSV_FILE)
 
     logger.info(f"Employee records found : {len(df)}")
 
-    engine = get_engine()
+    # ------------------------------------------------------
+    # Basic Validation
+    # ------------------------------------------------------
 
-    with engine.begin() as conn:
-
-        # --------------------------------------------------
-        # Basic Validation
-        # --------------------------------------------------
-
-        df = df.dropna(subset=[
+    df = df.dropna(
+        subset=[
             "EmployeeCode",
             "EmployeeName",
             "Department",
-            "Designation"
-        ])
-
-        df["CreatedDate"] = datetime.now()
-        df["ModifiedDate"] = datetime.now()
-
-        # --------------------------------------------------
-        # Prepare Final Dataset
-        # --------------------------------------------------
-
-        df = df[
-            [
-                "EmployeeCode",
-                "EmployeeName",
-                "Department",
-                "Designation",
-                "CreatedDate",
-                "ModifiedDate"
-            ]
+            "Designation",
         ]
+    )
 
-        # --------------------------------------------------
-        # Debug Info
-        # --------------------------------------------------
+    current_time = datetime.now()
 
-        logger.info("Final DataFrame columns:")
-        logger.info(list(df.columns))
+    df["CreatedDate"] = current_time
+    df["ModifiedDate"] = current_time
 
-        logger.info(f"Final record count : {len(df)}")
+    # ------------------------------------------------------
+    # Keep Required Columns
+    # ------------------------------------------------------
 
-        # --------------------------------------------------
-        # Load Dimension Table
-        # --------------------------------------------------
+    df = df[
+        [
+            "EmployeeCode",
+            "EmployeeName",
+            "Department",
+            "Designation",
+            "CreatedDate",
+            "ModifiedDate",
+        ]
+    ]
 
-        conn.execute(
-            text("DELETE FROM dim.DimEmployee")
-        )
+    logger.info(f"Valid employee records : {len(df)}")
+
+    engine = get_engine()
+
+    # ------------------------------------------------------
+    # Load Stage
+    # ------------------------------------------------------
+
+    with engine.begin() as conn:
+
+        logger.info("Clearing Stage.EmployeeStaging...")
+
+        conn.execute(text("TRUNCATE TABLE Stage.EmployeeStaging"))
+
+        logger.info("Loading Stage.EmployeeStaging...")
 
         df.to_sql(
-            name="DimEmployee",
+            name="EmployeeStaging",
             con=conn,
-            schema="dim",
+            schema="Stage",
             if_exists="append",
-            index=False
+            index=False,
+            chunksize=1000,
         )
+
+        logger.info("Executing etl.usp_LoadDimEmployee...")
+
+        conn.execute(text("EXEC etl.usp_LoadDimEmployee"))
 
     elapsed = datetime.now() - start_time
 
-    logger.info(f"Loaded {len(df)} employee records.")
-    logger.info(f"Completed in {elapsed}")
+    logger.info("=" * 60)
+    logger.info("EMPLOYEE MASTER LOAD COMPLETED")
+    logger.info(f"Records Processed : {len(df)}")
+    logger.info(f"Elapsed Time      : {elapsed}")
+    logger.info("=" * 60)
+
 
 # ==========================================================
 # Entry Point

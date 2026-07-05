@@ -1,5 +1,5 @@
 """
-Load Date Dimension into SQL Server
+Load Date Dimension into SQL Server (Stage -> MERGE -> Dimension)
 
 Author : Sultan Singh
 Project : SupplyChainDB-Pro
@@ -9,18 +9,8 @@ Project : SupplyChainDB-Pro
 # Project Bootstrap
 # ==========================================================
 
+import bootstrap
 from pathlib import Path
-import sys
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
-
-# ==========================================================
-# Standard Library Imports
-# ==========================================================
-
 from datetime import datetime
 
 # ==========================================================
@@ -34,7 +24,6 @@ from sqlalchemy import text
 # Project Imports
 # ==========================================================
 
-from Core.config import DATA_FOLDER
 from Core.database import get_engine
 from Core.logger import get_logger
 
@@ -45,96 +34,126 @@ from Core.logger import get_logger
 logger = get_logger()
 
 # ==========================================================
-# Configuration
+# Project Paths
 # ==========================================================
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+DATA_FOLDER = PROJECT_ROOT / "Data"
 
 CSV_FILE = DATA_FOLDER / "DimDate.csv"
 
 # ==========================================================
-# Functions
+# Main
 # ==========================================================
 
 def load_dim_date():
 
-    logger.info("Starting Date Dimension Load")
-
     start_time = datetime.now()
 
-    # ------------------------------------------------------
-    # Read CSV
-    # ------------------------------------------------------
+    logger.info("=" * 60)
+    logger.info("DATE DIMENSION ETL STARTED")
+    logger.info("=" * 60)
 
-    df = pd.read_csv(CSV_FILE)
+    try:
 
-    logger.info(f"Date records found : {len(df)}")
+        # --------------------------------------------------
+        # Validate Source File
+        # --------------------------------------------------
 
-    # ------------------------------------------------------
-    # Keep only columns required by SQL table
-    # ------------------------------------------------------
+        if not CSV_FILE.exists():
+            raise FileNotFoundError(f"Input file not found: {CSV_FILE}")
 
-    df = df[
-        [
-            "DateKey",
-            "FullDate",
-            "Day",
-            "Month",
-            "MonthName",
-            "Quarter",
-            "Year",
-            "WeekdayName",
-            "IsWeekend"
+        # --------------------------------------------------
+        # Read CSV
+        # --------------------------------------------------
+
+        df = pd.read_csv(CSV_FILE)
+
+        logger.info(f"Rows Read : {len(df)}")
+
+        if df.empty:
+            raise ValueError("DimDate CSV is empty.")
+
+        # --------------------------------------------------
+        # Keep Required Columns
+        # --------------------------------------------------
+
+        df = df[
+            [
+                "DateKey",
+                "FullDate",
+                "Day",
+                "Month",
+                "MonthName",
+                "Quarter",
+                "Year",
+                "WeekdayName",
+                "IsWeekend"
+            ]
         ]
-    ]
 
-    # ------------------------------------------------------
-    # Convert Data Types
-    # ------------------------------------------------------
+        # --------------------------------------------------
+        # Data Type Conversion
+        # --------------------------------------------------
 
-    df["FullDate"] = pd.to_datetime(df["FullDate"]).dt.date
+        df["FullDate"] = pd.to_datetime(df["FullDate"]).dt.date
+        df["DateKey"] = df["DateKey"].astype(int)
+        df["Day"] = df["Day"].astype(int)
+        df["Month"] = df["Month"].astype(int)
+        df["Quarter"] = df["Quarter"].astype(int)
+        df["Year"] = df["Year"].astype(int)
+        df["IsWeekend"] = df["IsWeekend"].astype(bool)
 
-    df["DateKey"] = df["DateKey"].astype(int)
-    df["Day"] = df["Day"].astype(int)
-    df["Month"] = df["Month"].astype(int)
-    df["Quarter"] = df["Quarter"].astype(int)
-    df["Year"] = df["Year"].astype(int)
-    df["IsWeekend"] = df["IsWeekend"].astype(bool)
+        # --------------------------------------------------
+        # Database Load
+        # --------------------------------------------------
 
-    # ------------------------------------------------------
-    # Load Data
-    # ------------------------------------------------------
+        engine = get_engine()
 
-    engine = get_engine()
+        with engine.begin() as connection:
 
-    with engine.begin() as conn:
-
-        conn.execute(
-            text("DELETE FROM dim.DimDate")
-        )
-
-        try:
-
-            # --------------------------------------------------
-            # Debug Load
-            # (Intentionally NOT using method='multi')
-            # --------------------------------------------------
-
-            df.to_sql(
-                name="DimDate",
-                con=conn,
-                schema="dim",
-                if_exists="append",
-                index=False
+            # Clear staging
+            connection.execute(
+                text("TRUNCATE TABLE stage.DateStaging")
             )
 
-        except Exception as ex:
+            # Load staging in batches
+            df.to_sql(
+                name="DateStaging",
+                con=connection,
+                schema="stage",
+                if_exists="append",
+                index=False,
+                chunksize=200
+            )
 
-            logger.exception("Failed to load DimDate.")
-            raise
+            logger.info("Loaded data into stage.DateStaging")
 
-    elapsed = datetime.now() - start_time
+            # Execute MERGE procedure
+            connection.execute(
+                text("EXEC etl.usp_LoadDimDate")
+            )
 
-    logger.info(f"Loaded {len(df)} date records.")
-    logger.info(f"Completed in {elapsed}")
+            logger.info("MERGE completed successfully")
+
+        end_time = datetime.now()
+
+        logger.info("=" * 60)
+        logger.info("DATE DIMENSION ETL COMPLETED SUCCESSFULLY")
+        logger.info("=" * 60)
+        logger.info(f"Rows Processed : {len(df)}")
+        logger.info(f"Start Time     : {start_time}")
+        logger.info(f"End Time       : {end_time}")
+        logger.info(f"Duration       : {end_time - start_time}")
+
+    except Exception as ex:
+
+        logger.error("=" * 60)
+        logger.error("DATE DIMENSION ETL FAILED")
+        logger.error("=" * 60)
+        logger.exception(ex)
+
 
 # ==========================================================
 # Entry Point

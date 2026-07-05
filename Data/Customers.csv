@@ -1,151 +1,151 @@
 CustomerCode,CustomerName,CustomerType,Industry,Country,State,City,SalesRegion,PaymentTerms,CreditLimit,Status,CreatedDate,ModifiedDate
-CUS0001,Industrial Solutions,Export,Cement,USA,Ohio,Columbus,Export,Net 60,500000,Active,2026-06-30,2026-06-30
-CUS0002,Dynamic Manufacturing,Dealer,Cement,USA,Ohio,Columbus,Export,Net 45,8250000,Active,2026-06-30,2026-06-30
-CUS0003,Prime Systems,Export,Construction,India,Delhi,New Delhi,North,Net 30,3600000,Active,2026-06-30,2026-06-30
-CUS0004,United Engineering,EPC,Construction,India,Maharashtra,Pune,West,Net 60,3650000,Active,2026-06-30,2026-06-30
-CUS0005,Industrial Industries,Dealer,Cement,India,Tamil Nadu,Chennai,South,Net 60,1900000,Active,2026-06-30,2026-06-30
-CUS0006,Industrial Technologies,OEM,Construction,India,Tamil Nadu,Chennai,South,Net 45,3000000,Active,2026-06-30,2026-06-30
-CUS0007,Precision Engineering,Dealer,Cement,India,Karnataka,Bengaluru,South,Net 60,2800000,Active,2026-06-30,2026-06-30
-CUS0008,Prime Industries,EPC,Power,India,Tamil Nadu,Chennai,South,Net 30,5350000,Active,2026-06-30,2026-06-30
-CUS0009,Dynamic Engineering,Export,Mining,India,Karnataka,Bengaluru,South,Advance,5200000,Active,2026-06-30,2026-06-30
-CUS0010,United Systems,OEM,Power,India,Delhi,New Delhi,North,Net 45,7800000,Active,2026-06-30,2026-06-30
-CUS0011,Precision Components,Dealer,Mining,USA,Ohio,Columbus,Export,Net 60,4200000,Active,2026-06-30,2026-06-30
-CUS0012,Precision Engineering,Export,Cement,USA,Ohio,Columbus,Export,Advance,8750000,Active,2026-06-30,2026-06-30
-CUS0013,United Solutions,OEM,Cement,India,Maharashtra,Pune,West,Net 45,3650000,Inactive,2026-06-30,2026-06-30
-CUS0014,Industrial Solutions,OEM,Power,USA,Ohio,Columbus,Export,Net 30,5300000,Active,2026-06-30,2026-06-30
-CUS0015,Dynamic Solutions,Export,Steel,India,Madhya Pradesh,Indore,Central,Net 60,7650000,Active,2026-06-30,2026-06-30
-CUS0016,Global Systems,OEM,Power,USA,Ohio,Columbus,Export,Net 60,3300000,Inactive,2026-06-30,2026-06-30
-CUS0017,Superior Industries,Distributor,Construction,India,Tamil Nadu,Chennai,South,Net 60,9850000,Active,2026-06-30,2026-06-30
-CUS0018,Alpha Engineering,Export,Manufacturing,India,West Bengal,Kolkata,East,Net 30,8100000,Active,2026-06-30,2026-06-30
-CUS0019,United Systems,Distributor,Steel,Germany,Bavaria,Munich,Export,Net 30,9000000,Active,2026-06-30,2026-06-30
-CUS0020,Dynamic Engineering,Dealer,Power,India,Maharashtra,Pune,West,Net 45,5200000,Active,2026-06-30,2026-06-30
-CUS0021,Alpha Industries,Dealer,Power,India,Gujarat,Ahmedabad,West,Net 60,8700000,Active,2026-06-30,2026-06-30
-CUS0022,Superior Equipments,EPC,Automotive,UAE,Dubai,Dubai,Export,Net 45,6250000,Active,2026-06-30,2026-06-30
-CUS0023,National Systems,OEM,Construction,India,Tamil Nadu,Chennai,South,Net 30,500000,Active,2026-06-30,2026-06-30
-CUS0024,Superior Components,Export,Automotive,India,Maharashtra,Pune,West,Net 30,6600000,Active,2026-06-30,2026-06-30
-CUS0025,Modern Technologies,EPC,Manufacturing,India,Karnataka,Bengaluru,South,Net 45,3750000,Active,2026-06-30,2026-06-30
-CUS0026,Superior Engineering,OEM,Mining,India,Tamil Nadu,Chennai,South,Net 30,4750000,Active,2026-06-30,2026-06-30
-CUS0027,Modern Engineering,Dealer,Construction,India,Karnataka,Bengaluru,South,Net 30,8750000,Active,2026-06-30,2026-06-30
-CUS0028,Industrial Systems,Export,Automotive,India,Karnataka,Bengaluru,South,Advance,3100000,Active,2026-06-30,2026-06-30
-CUS0029,Precision Equipments,Dealer,Manufacturing,India,Gujarat,Ahmedabad,West,Advance,5250000,Active,2026-06-30,2026-06-30
-CUS0030,Industrial Components,OEM,Automotive,India,Gujarat,Ahmedabad,West,Net 30,9000000,Active,2026-06-30,2026-06-30
-CUS0031,Prime Equipments,Distributor,Mining,UAE,Dubai,Dubai,Export,Net 45,5300000,Active,2026-06-30,2026-06-30
-CUS0032,Precision Industries,Distributor,Automotive,India,Madhya Pradesh,Indore,Central,Net 60,2750000,Active,2026-06-30,2026-06-30
-CUS0033,United Solutions,EPC,Power,India,West Bengal,Kolkata,East,Net 30,9350000,Active,2026-06-30,2026-06-30
-CUS0034,Prime Systems,EPC,Mining,India,Delhi,New Delhi,North,Net 30,4000000,Active,2026-06-30,2026-06-30
-CUS0035,Alpha Technologies,Distributor,Cement,Germany,Bavaria,Munich,Export,Net 45,1950000,Active,2026-06-30,2026-06-30
-CUS0036,Alpha Technologies,Dealer,Cement,India,Karnataka,Bengaluru,South,Net 30,5000000,Active,2026-06-30,2026-06-30
-CUS0037,Precision Engineering,Export,Automotive,UAE,Dubai,Dubai,Export,Net 45,6050000,Active,2026-06-30,2026-06-30
-CUS0038,Industrial Components,EPC,Steel,India,Madhya Pradesh,Indore,Central,Net 45,3300000,Active,2026-06-30,2026-06-30
-CUS0039,Modern Technologies,Distributor,Automotive,UAE,Dubai,Dubai,Export,Net 30,2300000,Active,2026-06-30,2026-06-30
-CUS0040,Industrial Manufacturing,Export,Automotive,India,Tamil Nadu,Chennai,South,Advance,6450000,Active,2026-06-30,2026-06-30
-CUS0041,Precision Industries,Dealer,Power,India,Gujarat,Ahmedabad,West,Net 45,600000,Active,2026-06-30,2026-06-30
-CUS0042,National Systems,Dealer,Automotive,India,West Bengal,Kolkata,East,Net 60,7650000,Active,2026-06-30,2026-06-30
-CUS0043,Global Manufacturing,OEM,Automotive,India,Karnataka,Bengaluru,South,Net 45,3300000,Active,2026-06-30,2026-06-30
-CUS0044,Modern Manufacturing,Dealer,Mining,India,Tamil Nadu,Chennai,South,Net 30,9350000,Active,2026-06-30,2026-06-30
-CUS0045,Prime Systems,EPC,Automotive,India,West Bengal,Kolkata,East,Net 60,6800000,Active,2026-06-30,2026-06-30
-CUS0046,Industrial Manufacturing,Distributor,Manufacturing,India,Delhi,New Delhi,North,Net 45,7550000,Active,2026-06-30,2026-06-30
-CUS0047,Modern Manufacturing,Export,Automotive,India,Tamil Nadu,Chennai,South,Net 30,6700000,Active,2026-06-30,2026-06-30
-CUS0048,Global Systems,Export,Manufacturing,India,Tamil Nadu,Chennai,South,Advance,5700000,Active,2026-06-30,2026-06-30
-CUS0049,Dynamic Manufacturing,Export,Mining,USA,Ohio,Columbus,Export,Net 30,8900000,Active,2026-06-30,2026-06-30
-CUS0050,National Technologies,OEM,Construction,India,Tamil Nadu,Chennai,South,Net 30,4750000,Active,2026-06-30,2026-06-30
-CUS0051,Precision Systems,Export,Steel,UAE,Dubai,Dubai,Export,Net 30,6950000,Active,2026-06-30,2026-06-30
-CUS0052,Superior Engineering,Distributor,Mining,India,Maharashtra,Pune,West,Net 30,6550000,Active,2026-06-30,2026-06-30
-CUS0053,Industrial Engineering,EPC,Construction,India,West Bengal,Kolkata,East,Net 30,5950000,Active,2026-06-30,2026-06-30
-CUS0054,Alpha Components,Dealer,Mining,Germany,Bavaria,Munich,Export,Net 60,550000,Active,2026-06-30,2026-06-30
-CUS0055,Precision Technologies,Distributor,Manufacturing,India,West Bengal,Kolkata,East,Net 45,8150000,Active,2026-06-30,2026-06-30
-CUS0056,Prime Components,OEM,Manufacturing,UAE,Dubai,Dubai,Export,Advance,6200000,Active,2026-06-30,2026-06-30
-CUS0057,United Equipments,Distributor,Cement,USA,Ohio,Columbus,Export,Net 45,9850000,Active,2026-06-30,2026-06-30
-CUS0058,National Engineering,Distributor,Cement,India,Maharashtra,Pune,West,Net 60,9500000,Active,2026-06-30,2026-06-30
-CUS0059,National Engineering,Distributor,Automotive,Germany,Bavaria,Munich,Export,Net 60,3150000,Active,2026-06-30,2026-06-30
-CUS0060,Modern Systems,Dealer,Cement,India,Madhya Pradesh,Indore,Central,Net 45,7750000,Active,2026-06-30,2026-06-30
-CUS0061,Prime Industries,Dealer,Manufacturing,India,Madhya Pradesh,Indore,Central,Advance,950000,Active,2026-06-30,2026-06-30
-CUS0062,Alpha Technologies,Export,Manufacturing,India,Karnataka,Bengaluru,South,Net 45,4200000,Active,2026-06-30,2026-06-30
-CUS0063,Industrial Technologies,Distributor,Mining,India,Delhi,New Delhi,North,Advance,7600000,Active,2026-06-30,2026-06-30
-CUS0064,Dynamic Technologies,EPC,Power,UAE,Dubai,Dubai,Export,Advance,3450000,Active,2026-06-30,2026-06-30
-CUS0065,Superior Engineering,EPC,Power,India,Gujarat,Ahmedabad,West,Net 45,1600000,Active,2026-06-30,2026-06-30
-CUS0066,Industrial Manufacturing,EPC,Cement,Germany,Bavaria,Munich,Export,Net 60,7900000,Active,2026-06-30,2026-06-30
-CUS0067,Alpha Equipments,Export,Power,India,Madhya Pradesh,Indore,Central,Advance,2500000,Inactive,2026-06-30,2026-06-30
-CUS0068,Industrial Engineering,Distributor,Manufacturing,India,Delhi,New Delhi,North,Advance,8450000,Active,2026-06-30,2026-06-30
-CUS0069,Superior Technologies,Dealer,Steel,India,Madhya Pradesh,Indore,Central,Net 60,3650000,Active,2026-06-30,2026-06-30
-CUS0070,Dynamic Solutions,Distributor,Mining,UAE,Dubai,Dubai,Export,Net 45,6100000,Active,2026-06-30,2026-06-30
-CUS0071,Precision Industries,Dealer,Automotive,India,Maharashtra,Pune,West,Net 60,3250000,Active,2026-06-30,2026-06-30
-CUS0072,Modern Equipments,EPC,Cement,India,West Bengal,Kolkata,East,Net 30,5250000,Active,2026-06-30,2026-06-30
-CUS0073,Superior Equipments,Export,Mining,India,Karnataka,Bengaluru,South,Net 60,7000000,Active,2026-06-30,2026-06-30
-CUS0074,Alpha Technologies,Export,Automotive,UAE,Dubai,Dubai,Export,Net 30,4600000,Active,2026-06-30,2026-06-30
-CUS0075,Dynamic Technologies,OEM,Cement,USA,Ohio,Columbus,Export,Net 60,4600000,Active,2026-06-30,2026-06-30
-CUS0076,Superior Technologies,OEM,Mining,India,Maharashtra,Pune,West,Advance,3600000,Active,2026-06-30,2026-06-30
-CUS0077,Alpha Technologies,Dealer,Manufacturing,India,Tamil Nadu,Chennai,South,Net 30,4750000,Active,2026-06-30,2026-06-30
-CUS0078,Superior Industries,Distributor,Steel,India,Gujarat,Ahmedabad,West,Net 30,8650000,Active,2026-06-30,2026-06-30
-CUS0079,Precision Components,Dealer,Construction,India,Madhya Pradesh,Indore,Central,Advance,8700000,Active,2026-06-30,2026-06-30
-CUS0080,Global Manufacturing,Dealer,Steel,India,Delhi,New Delhi,North,Advance,7250000,Active,2026-06-30,2026-06-30
-CUS0081,National Manufacturing,Distributor,Cement,India,Tamil Nadu,Chennai,South,Advance,5850000,Active,2026-06-30,2026-06-30
-CUS0082,Modern Manufacturing,Export,Steel,Germany,Bavaria,Munich,Export,Net 45,1600000,Active,2026-06-30,2026-06-30
-CUS0083,Dynamic Industries,OEM,Automotive,India,Karnataka,Bengaluru,South,Net 45,1400000,Active,2026-06-30,2026-06-30
-CUS0084,Dynamic Components,Distributor,Mining,UAE,Dubai,Dubai,Export,Advance,8550000,Active,2026-06-30,2026-06-30
-CUS0085,Precision Technologies,EPC,Manufacturing,India,Delhi,New Delhi,North,Net 60,3050000,Active,2026-06-30,2026-06-30
-CUS0086,Dynamic Solutions,Export,Steel,India,Madhya Pradesh,Indore,Central,Advance,9700000,Active,2026-06-30,2026-06-30
-CUS0087,Dynamic Industries,Distributor,Cement,India,Madhya Pradesh,Indore,Central,Advance,2000000,Active,2026-06-30,2026-06-30
-CUS0088,Modern Systems,EPC,Automotive,UAE,Dubai,Dubai,Export,Advance,2850000,Active,2026-06-30,2026-06-30
-CUS0089,National Equipments,EPC,Manufacturing,India,Maharashtra,Pune,West,Net 45,8450000,Active,2026-06-30,2026-06-30
-CUS0090,Global Equipments,Distributor,Manufacturing,India,Maharashtra,Pune,West,Net 30,5550000,Active,2026-06-30,2026-06-30
-CUS0091,Modern Components,Export,Steel,UAE,Dubai,Dubai,Export,Net 60,4900000,Active,2026-06-30,2026-06-30
-CUS0092,Global Industries,Distributor,Construction,India,Maharashtra,Pune,West,Net 45,7850000,Active,2026-06-30,2026-06-30
-CUS0093,Industrial Manufacturing,Export,Construction,UAE,Dubai,Dubai,Export,Net 30,5850000,Active,2026-06-30,2026-06-30
-CUS0094,Alpha Equipments,Distributor,Construction,India,West Bengal,Kolkata,East,Net 45,6500000,Active,2026-06-30,2026-06-30
-CUS0095,National Equipments,OEM,Power,India,Madhya Pradesh,Indore,Central,Net 45,6200000,Active,2026-06-30,2026-06-30
-CUS0096,Dynamic Systems,Dealer,Cement,India,Tamil Nadu,Chennai,South,Advance,2950000,Active,2026-06-30,2026-06-30
-CUS0097,Superior Solutions,Export,Construction,India,West Bengal,Kolkata,East,Net 30,3300000,Active,2026-06-30,2026-06-30
-CUS0098,Global Industries,Export,Manufacturing,UAE,Dubai,Dubai,Export,Advance,3100000,Active,2026-06-30,2026-06-30
-CUS0099,Precision Technologies,Export,Steel,India,West Bengal,Kolkata,East,Net 60,600000,Active,2026-06-30,2026-06-30
-CUS0100,Industrial Industries,Dealer,Cement,USA,Ohio,Columbus,Export,Net 30,6300000,Active,2026-06-30,2026-06-30
-CUS0101,Industrial Solutions,EPC,Automotive,India,Karnataka,Bengaluru,South,Advance,3900000,Active,2026-06-30,2026-06-30
-CUS0102,Alpha Equipments,Export,Cement,India,Delhi,New Delhi,North,Net 45,3900000,Active,2026-06-30,2026-06-30
-CUS0103,National Equipments,Export,Manufacturing,India,Gujarat,Ahmedabad,West,Net 60,1500000,Active,2026-06-30,2026-06-30
-CUS0104,United Equipments,Dealer,Mining,India,Karnataka,Bengaluru,South,Net 60,6850000,Active,2026-06-30,2026-06-30
-CUS0105,Prime Solutions,OEM,Cement,India,West Bengal,Kolkata,East,Advance,800000,Active,2026-06-30,2026-06-30
-CUS0106,Superior Technologies,Distributor,Mining,USA,Ohio,Columbus,Export,Net 45,5400000,Active,2026-06-30,2026-06-30
-CUS0107,Superior Engineering,Dealer,Steel,USA,Ohio,Columbus,Export,Net 60,4600000,Inactive,2026-06-30,2026-06-30
-CUS0108,Superior Engineering,OEM,Manufacturing,India,Karnataka,Bengaluru,South,Net 30,2250000,Active,2026-06-30,2026-06-30
-CUS0109,Dynamic Industries,Export,Steel,USA,Ohio,Columbus,Export,Net 60,3400000,Inactive,2026-06-30,2026-06-30
-CUS0110,Global Technologies,Dealer,Automotive,USA,Ohio,Columbus,Export,Advance,4650000,Active,2026-06-30,2026-06-30
-CUS0111,National Solutions,Export,Cement,USA,Ohio,Columbus,Export,Advance,9600000,Active,2026-06-30,2026-06-30
-CUS0112,Industrial Engineering,OEM,Power,India,Tamil Nadu,Chennai,South,Net 45,3300000,Active,2026-06-30,2026-06-30
-CUS0113,Global Equipments,Distributor,Construction,USA,Ohio,Columbus,Export,Net 45,4850000,Active,2026-06-30,2026-06-30
-CUS0114,Alpha Components,Export,Power,India,Gujarat,Ahmedabad,West,Net 45,4600000,Active,2026-06-30,2026-06-30
-CUS0115,Prime Equipments,EPC,Construction,India,Maharashtra,Pune,West,Advance,4500000,Inactive,2026-06-30,2026-06-30
-CUS0116,Precision Engineering,EPC,Power,India,Madhya Pradesh,Indore,Central,Net 60,1400000,Active,2026-06-30,2026-06-30
-CUS0117,National Equipments,EPC,Construction,UAE,Dubai,Dubai,Export,Net 60,3800000,Inactive,2026-06-30,2026-06-30
-CUS0118,Dynamic Industries,EPC,Power,India,Gujarat,Ahmedabad,West,Net 60,7250000,Active,2026-06-30,2026-06-30
-CUS0119,National Solutions,Distributor,Steel,USA,Ohio,Columbus,Export,Net 45,3500000,Active,2026-06-30,2026-06-30
-CUS0120,Alpha Manufacturing,Distributor,Cement,India,Tamil Nadu,Chennai,South,Net 45,2950000,Active,2026-06-30,2026-06-30
-CUS0121,Precision Technologies,Export,Construction,UAE,Dubai,Dubai,Export,Net 30,9500000,Active,2026-06-30,2026-06-30
-CUS0122,National Industries,OEM,Steel,Germany,Bavaria,Munich,Export,Net 30,700000,Active,2026-06-30,2026-06-30
-CUS0123,Alpha Solutions,Distributor,Power,India,Karnataka,Bengaluru,South,Net 60,3400000,Inactive,2026-06-30,2026-06-30
-CUS0124,National Engineering,Export,Cement,UAE,Dubai,Dubai,Export,Net 30,4750000,Active,2026-06-30,2026-06-30
-CUS0125,Superior Technologies,EPC,Automotive,USA,Ohio,Columbus,Export,Advance,7650000,Active,2026-06-30,2026-06-30
-CUS0126,Industrial Technologies,Distributor,Manufacturing,India,Maharashtra,Pune,West,Net 60,3100000,Inactive,2026-06-30,2026-06-30
-CUS0127,Dynamic Solutions,OEM,Steel,India,Gujarat,Ahmedabad,West,Advance,8100000,Active,2026-06-30,2026-06-30
-CUS0128,Precision Technologies,Dealer,Automotive,India,Karnataka,Bengaluru,South,Net 60,6250000,Active,2026-06-30,2026-06-30
-CUS0129,Prime Equipments,Export,Steel,India,Delhi,New Delhi,North,Net 30,2550000,Inactive,2026-06-30,2026-06-30
-CUS0130,Alpha Engineering,OEM,Mining,India,Karnataka,Bengaluru,South,Net 60,7800000,Active,2026-06-30,2026-06-30
-CUS0131,National Components,Distributor,Manufacturing,India,Maharashtra,Pune,West,Advance,6650000,Active,2026-06-30,2026-06-30
-CUS0132,United Systems,EPC,Manufacturing,Germany,Bavaria,Munich,Export,Net 30,4650000,Active,2026-06-30,2026-06-30
-CUS0133,Prime Equipments,Export,Power,India,West Bengal,Kolkata,East,Advance,4250000,Active,2026-06-30,2026-06-30
-CUS0134,National Manufacturing,Export,Mining,UAE,Dubai,Dubai,Export,Net 60,8750000,Active,2026-06-30,2026-06-30
-CUS0135,Superior Technologies,OEM,Steel,India,Karnataka,Bengaluru,South,Net 45,2150000,Active,2026-06-30,2026-06-30
-CUS0136,Dynamic Industries,OEM,Steel,Germany,Bavaria,Munich,Export,Net 45,8750000,Active,2026-06-30,2026-06-30
-CUS0137,National Equipments,Dealer,Construction,India,Karnataka,Bengaluru,South,Advance,3450000,Active,2026-06-30,2026-06-30
-CUS0138,Dynamic Manufacturing,Export,Manufacturing,USA,Ohio,Columbus,Export,Net 30,3800000,Active,2026-06-30,2026-06-30
-CUS0139,Alpha Engineering,Export,Construction,India,West Bengal,Kolkata,East,Net 60,8950000,Active,2026-06-30,2026-06-30
-CUS0140,National Technologies,Distributor,Steel,India,Karnataka,Bengaluru,South,Advance,3900000,Active,2026-06-30,2026-06-30
-CUS0141,Prime Components,Distributor,Cement,India,Karnataka,Bengaluru,South,Net 45,8500000,Active,2026-06-30,2026-06-30
-CUS0142,National Equipments,Distributor,Cement,USA,Ohio,Columbus,Export,Advance,600000,Inactive,2026-06-30,2026-06-30
-CUS0143,United Components,Export,Construction,India,Tamil Nadu,Chennai,South,Net 60,9350000,Active,2026-06-30,2026-06-30
-CUS0144,United Engineering,Export,Manufacturing,India,Karnataka,Bengaluru,South,Net 30,3650000,Active,2026-06-30,2026-06-30
-CUS0145,Industrial Industries,OEM,Mining,UAE,Dubai,Dubai,Export,Net 45,5250000,Active,2026-06-30,2026-06-30
-CUS0146,Prime Engineering,Dealer,Automotive,USA,Ohio,Columbus,Export,Net 60,8050000,Active,2026-06-30,2026-06-30
-CUS0147,Global Industries,OEM,Mining,India,Madhya Pradesh,Indore,Central,Net 60,6550000,Active,2026-06-30,2026-06-30
-CUS0148,Precision Technologies,OEM,Construction,India,Gujarat,Ahmedabad,West,Net 30,4950000,Active,2026-06-30,2026-06-30
-CUS0149,Alpha Systems,Dealer,Mining,India,Gujarat,Ahmedabad,West,Net 45,4350000,Active,2026-06-30,2026-06-30
-CUS0150,Dynamic Industries,Dealer,Automotive,India,Tamil Nadu,Chennai,South,Advance,5200000,Active,2026-06-30,2026-06-30
+CUS0001,United Components,OEM,Construction,India,Karnataka,Bengaluru,South,Net 60,1250000,Active,2026-07-05,2026-07-05
+CUS0002,Precision Solutions,Export,Mining,India,West Bengal,Kolkata,East,Net 30,2500000,Active,2026-07-05,2026-07-05
+CUS0003,Precision Manufacturing,Export,Steel,India,Madhya Pradesh,Indore,Central,Net 60,9200000,Active,2026-07-05,2026-07-05
+CUS0004,Dynamic Solutions,Dealer,Cement,India,Gujarat,Ahmedabad,West,Net 45,9550000,Active,2026-07-05,2026-07-05
+CUS0005,Global Components,Dealer,Manufacturing,India,Maharashtra,Pune,West,Net 60,1650000,Active,2026-07-05,2026-07-05
+CUS0006,Industrial Manufacturing,Distributor,Construction,India,Gujarat,Ahmedabad,West,Net 45,6850000,Active,2026-07-05,2026-07-05
+CUS0007,Alpha Technologies,OEM,Construction,India,Madhya Pradesh,Indore,Central,Net 45,9550000,Active,2026-07-05,2026-07-05
+CUS0008,Industrial Manufacturing,EPC,Power,USA,Ohio,Columbus,Export,Net 60,900000,Active,2026-07-05,2026-07-05
+CUS0009,Alpha Engineering,Dealer,Cement,India,Madhya Pradesh,Indore,Central,Advance,1650000,Active,2026-07-05,2026-07-05
+CUS0010,Modern Technologies,Distributor,Cement,India,Karnataka,Bengaluru,South,Net 60,3450000,Active,2026-07-05,2026-07-05
+CUS0011,National Industries,Dealer,Construction,India,Madhya Pradesh,Indore,Central,Advance,2500000,Active,2026-07-05,2026-07-05
+CUS0012,Prime Systems,EPC,Power,India,West Bengal,Kolkata,East,Net 45,750000,Active,2026-07-05,2026-07-05
+CUS0013,Prime Industries,EPC,Construction,India,Gujarat,Ahmedabad,West,Net 30,5000000,Active,2026-07-05,2026-07-05
+CUS0014,Precision Technologies,OEM,Construction,India,Madhya Pradesh,Indore,Central,Net 45,600000,Active,2026-07-05,2026-07-05
+CUS0015,National Engineering,EPC,Steel,India,Madhya Pradesh,Indore,Central,Net 60,500000,Active,2026-07-05,2026-07-05
+CUS0016,Prime Solutions,OEM,Power,India,Karnataka,Bengaluru,South,Net 45,9750000,Active,2026-07-05,2026-07-05
+CUS0017,Modern Components,Export,Automotive,India,Madhya Pradesh,Indore,Central,Net 30,7350000,Active,2026-07-05,2026-07-05
+CUS0018,Alpha Solutions,EPC,Mining,India,West Bengal,Kolkata,East,Advance,9650000,Active,2026-07-05,2026-07-05
+CUS0019,Alpha Engineering,Distributor,Automotive,India,Karnataka,Bengaluru,South,Net 45,9000000,Active,2026-07-05,2026-07-05
+CUS0020,Global Engineering,OEM,Mining,India,West Bengal,Kolkata,East,Advance,9250000,Active,2026-07-05,2026-07-05
+CUS0021,National Industries,OEM,Steel,India,Madhya Pradesh,Indore,Central,Net 60,900000,Active,2026-07-05,2026-07-05
+CUS0022,National Engineering,Dealer,Mining,India,Karnataka,Bengaluru,South,Net 60,6350000,Active,2026-07-05,2026-07-05
+CUS0023,Dynamic Manufacturing,EPC,Construction,UAE,Dubai,Dubai,Export,Net 60,7800000,Active,2026-07-05,2026-07-05
+CUS0024,Global Solutions,Dealer,Construction,India,West Bengal,Kolkata,East,Net 60,3750000,Active,2026-07-05,2026-07-05
+CUS0025,Prime Equipments,EPC,Cement,India,Maharashtra,Pune,West,Advance,5400000,Active,2026-07-05,2026-07-05
+CUS0026,Industrial Industries,Dealer,Power,India,West Bengal,Kolkata,East,Net 60,9450000,Active,2026-07-05,2026-07-05
+CUS0027,Precision Engineering,Export,Steel,USA,Ohio,Columbus,Export,Net 60,9800000,Active,2026-07-05,2026-07-05
+CUS0028,Industrial Equipments,Distributor,Steel,India,Madhya Pradesh,Indore,Central,Net 45,1450000,Active,2026-07-05,2026-07-05
+CUS0029,Industrial Technologies,OEM,Mining,UAE,Dubai,Dubai,Export,Net 60,1850000,Active,2026-07-05,2026-07-05
+CUS0030,Precision Industries,Dealer,Steel,Germany,Bavaria,Munich,Export,Net 30,9050000,Active,2026-07-05,2026-07-05
+CUS0031,Alpha Engineering,Distributor,Automotive,India,Delhi,New Delhi,North,Net 30,4650000,Inactive,2026-07-05,2026-07-05
+CUS0032,Superior Technologies,Dealer,Manufacturing,India,Karnataka,Bengaluru,South,Advance,8250000,Active,2026-07-05,2026-07-05
+CUS0033,Superior Systems,Export,Construction,Germany,Bavaria,Munich,Export,Advance,6600000,Active,2026-07-05,2026-07-05
+CUS0034,United Engineering,Distributor,Automotive,India,Gujarat,Ahmedabad,West,Advance,9800000,Active,2026-07-05,2026-07-05
+CUS0035,Superior Components,EPC,Mining,India,Delhi,New Delhi,North,Net 30,9150000,Inactive,2026-07-05,2026-07-05
+CUS0036,Alpha Engineering,EPC,Steel,India,West Bengal,Kolkata,East,Net 60,1550000,Active,2026-07-05,2026-07-05
+CUS0037,Industrial Systems,Dealer,Mining,India,Delhi,New Delhi,North,Net 30,7600000,Active,2026-07-05,2026-07-05
+CUS0038,Dynamic Industries,Dealer,Steel,India,Gujarat,Ahmedabad,West,Advance,1300000,Active,2026-07-05,2026-07-05
+CUS0039,Global Engineering,Distributor,Automotive,UAE,Dubai,Dubai,Export,Net 30,3800000,Active,2026-07-05,2026-07-05
+CUS0040,Modern Equipments,Distributor,Automotive,India,Delhi,New Delhi,North,Net 45,4050000,Active,2026-07-05,2026-07-05
+CUS0041,Modern Systems,OEM,Automotive,Germany,Bavaria,Munich,Export,Advance,2750000,Active,2026-07-05,2026-07-05
+CUS0042,Dynamic Manufacturing,Distributor,Construction,India,Delhi,New Delhi,North,Advance,7500000,Inactive,2026-07-05,2026-07-05
+CUS0043,Prime Manufacturing,Export,Manufacturing,India,Tamil Nadu,Chennai,South,Net 60,1600000,Active,2026-07-05,2026-07-05
+CUS0044,Modern Industries,OEM,Mining,India,Delhi,New Delhi,North,Advance,2000000,Active,2026-07-05,2026-07-05
+CUS0045,Modern Industries,Dealer,Automotive,India,Madhya Pradesh,Indore,Central,Net 45,2300000,Active,2026-07-05,2026-07-05
+CUS0046,Dynamic Industries,Export,Construction,India,Karnataka,Bengaluru,South,Net 30,8150000,Active,2026-07-05,2026-07-05
+CUS0047,Global Technologies,Dealer,Automotive,India,Madhya Pradesh,Indore,Central,Net 30,5100000,Active,2026-07-05,2026-07-05
+CUS0048,Superior Industries,OEM,Power,India,Karnataka,Bengaluru,South,Net 30,9350000,Active,2026-07-05,2026-07-05
+CUS0049,Dynamic Industries,EPC,Automotive,India,West Bengal,Kolkata,East,Net 30,9650000,Active,2026-07-05,2026-07-05
+CUS0050,Alpha Technologies,EPC,Cement,USA,Ohio,Columbus,Export,Net 45,5700000,Active,2026-07-05,2026-07-05
+CUS0051,Superior Technologies,EPC,Power,India,West Bengal,Kolkata,East,Net 60,6100000,Active,2026-07-05,2026-07-05
+CUS0052,United Manufacturing,EPC,Steel,UAE,Dubai,Dubai,Export,Advance,8950000,Active,2026-07-05,2026-07-05
+CUS0053,Dynamic Solutions,EPC,Steel,India,West Bengal,Kolkata,East,Net 30,1050000,Active,2026-07-05,2026-07-05
+CUS0054,Precision Components,Export,Manufacturing,USA,Ohio,Columbus,Export,Advance,2850000,Active,2026-07-05,2026-07-05
+CUS0055,United Engineering,OEM,Cement,India,Karnataka,Bengaluru,South,Advance,9500000,Inactive,2026-07-05,2026-07-05
+CUS0056,Superior Equipments,Export,Mining,India,Gujarat,Ahmedabad,West,Net 60,3100000,Active,2026-07-05,2026-07-05
+CUS0057,United Engineering,Dealer,Steel,India,Madhya Pradesh,Indore,Central,Advance,2700000,Active,2026-07-05,2026-07-05
+CUS0058,Precision Engineering,OEM,Cement,USA,Ohio,Columbus,Export,Net 45,1150000,Active,2026-07-05,2026-07-05
+CUS0059,United Technologies,OEM,Manufacturing,USA,Ohio,Columbus,Export,Net 45,6700000,Active,2026-07-05,2026-07-05
+CUS0060,Global Solutions,EPC,Power,India,West Bengal,Kolkata,East,Net 30,6000000,Active,2026-07-05,2026-07-05
+CUS0061,Alpha Systems,Distributor,Construction,USA,Ohio,Columbus,Export,Net 45,750000,Active,2026-07-05,2026-07-05
+CUS0062,Dynamic Solutions,Export,Construction,India,West Bengal,Kolkata,East,Net 60,2100000,Active,2026-07-05,2026-07-05
+CUS0063,Alpha Industries,Dealer,Construction,Germany,Bavaria,Munich,Export,Net 60,9950000,Active,2026-07-05,2026-07-05
+CUS0064,National Technologies,EPC,Automotive,UAE,Dubai,Dubai,Export,Net 30,3550000,Active,2026-07-05,2026-07-05
+CUS0065,Modern Solutions,OEM,Automotive,India,West Bengal,Kolkata,East,Net 30,800000,Active,2026-07-05,2026-07-05
+CUS0066,Alpha Equipments,Dealer,Steel,India,Maharashtra,Pune,West,Net 45,5950000,Active,2026-07-05,2026-07-05
+CUS0067,National Components,OEM,Steel,India,Karnataka,Bengaluru,South,Advance,1050000,Active,2026-07-05,2026-07-05
+CUS0068,Global Systems,EPC,Cement,India,Gujarat,Ahmedabad,West,Net 45,6600000,Active,2026-07-05,2026-07-05
+CUS0069,National Manufacturing,Dealer,Construction,India,West Bengal,Kolkata,East,Net 30,1250000,Active,2026-07-05,2026-07-05
+CUS0070,Prime Manufacturing,EPC,Construction,India,Tamil Nadu,Chennai,South,Net 45,5300000,Active,2026-07-05,2026-07-05
+CUS0071,Dynamic Technologies,Dealer,Manufacturing,India,Karnataka,Bengaluru,South,Net 30,6500000,Active,2026-07-05,2026-07-05
+CUS0072,Dynamic Technologies,Distributor,Mining,USA,Ohio,Columbus,Export,Net 45,1250000,Active,2026-07-05,2026-07-05
+CUS0073,United Components,Export,Cement,India,Madhya Pradesh,Indore,Central,Net 30,3850000,Active,2026-07-05,2026-07-05
+CUS0074,United Components,Dealer,Cement,USA,Ohio,Columbus,Export,Net 45,1400000,Active,2026-07-05,2026-07-05
+CUS0075,Superior Components,Distributor,Construction,India,Delhi,New Delhi,North,Advance,9300000,Active,2026-07-05,2026-07-05
+CUS0076,Industrial Components,Export,Construction,India,Madhya Pradesh,Indore,Central,Advance,3150000,Active,2026-07-05,2026-07-05
+CUS0077,Global Solutions,EPC,Construction,UAE,Dubai,Dubai,Export,Net 45,5200000,Active,2026-07-05,2026-07-05
+CUS0078,Prime Technologies,Dealer,Automotive,India,Madhya Pradesh,Indore,Central,Net 60,8200000,Active,2026-07-05,2026-07-05
+CUS0079,Precision Solutions,Dealer,Construction,India,Tamil Nadu,Chennai,South,Net 30,5450000,Active,2026-07-05,2026-07-05
+CUS0080,National Solutions,OEM,Power,India,Karnataka,Bengaluru,South,Advance,4100000,Active,2026-07-05,2026-07-05
+CUS0081,Superior Engineering,Dealer,Cement,Germany,Bavaria,Munich,Export,Net 60,6200000,Active,2026-07-05,2026-07-05
+CUS0082,Alpha Systems,Export,Manufacturing,India,Gujarat,Ahmedabad,West,Advance,8900000,Active,2026-07-05,2026-07-05
+CUS0083,United Systems,OEM,Cement,Germany,Bavaria,Munich,Export,Net 30,7200000,Active,2026-07-05,2026-07-05
+CUS0084,Global Engineering,Export,Steel,USA,Ohio,Columbus,Export,Net 30,8150000,Active,2026-07-05,2026-07-05
+CUS0085,Superior Industries,Dealer,Power,India,Gujarat,Ahmedabad,West,Net 60,8750000,Active,2026-07-05,2026-07-05
+CUS0086,Alpha Technologies,Export,Steel,India,Maharashtra,Pune,West,Net 45,7250000,Active,2026-07-05,2026-07-05
+CUS0087,Precision Equipments,OEM,Cement,India,Madhya Pradesh,Indore,Central,Net 30,4350000,Active,2026-07-05,2026-07-05
+CUS0088,Modern Industries,Export,Manufacturing,India,West Bengal,Kolkata,East,Net 30,1050000,Active,2026-07-05,2026-07-05
+CUS0089,Dynamic Systems,Export,Automotive,India,Madhya Pradesh,Indore,Central,Net 30,9750000,Active,2026-07-05,2026-07-05
+CUS0090,Global Equipments,Dealer,Manufacturing,India,Delhi,New Delhi,North,Net 60,7500000,Inactive,2026-07-05,2026-07-05
+CUS0091,National Components,EPC,Manufacturing,India,Karnataka,Bengaluru,South,Advance,8050000,Active,2026-07-05,2026-07-05
+CUS0092,Alpha Industries,Export,Cement,India,Tamil Nadu,Chennai,South,Advance,8950000,Active,2026-07-05,2026-07-05
+CUS0093,Alpha Engineering,Export,Steel,USA,Ohio,Columbus,Export,Net 30,1750000,Active,2026-07-05,2026-07-05
+CUS0094,National Engineering,Distributor,Cement,USA,Ohio,Columbus,Export,Net 60,8800000,Active,2026-07-05,2026-07-05
+CUS0095,Dynamic Engineering,Dealer,Power,India,Delhi,New Delhi,North,Net 30,6250000,Active,2026-07-05,2026-07-05
+CUS0096,Global Engineering,Dealer,Automotive,USA,Ohio,Columbus,Export,Net 45,9750000,Active,2026-07-05,2026-07-05
+CUS0097,Precision Industries,Distributor,Steel,Germany,Bavaria,Munich,Export,Advance,5750000,Active,2026-07-05,2026-07-05
+CUS0098,Superior Components,Distributor,Automotive,India,Karnataka,Bengaluru,South,Net 60,9150000,Active,2026-07-05,2026-07-05
+CUS0099,Industrial Industries,Dealer,Power,India,West Bengal,Kolkata,East,Net 60,950000,Active,2026-07-05,2026-07-05
+CUS0100,Industrial Equipments,EPC,Power,India,Delhi,New Delhi,North,Advance,750000,Active,2026-07-05,2026-07-05
+CUS0101,Superior Components,Export,Automotive,India,Gujarat,Ahmedabad,West,Net 45,5150000,Active,2026-07-05,2026-07-05
+CUS0102,Modern Industries,EPC,Cement,India,Delhi,New Delhi,North,Net 60,2450000,Active,2026-07-05,2026-07-05
+CUS0103,Dynamic Components,Distributor,Cement,India,Karnataka,Bengaluru,South,Net 30,750000,Active,2026-07-05,2026-07-05
+CUS0104,Global Technologies,Export,Mining,India,Delhi,New Delhi,North,Net 30,2400000,Active,2026-07-05,2026-07-05
+CUS0105,United Industries,Export,Manufacturing,India,Maharashtra,Pune,West,Net 45,7550000,Active,2026-07-05,2026-07-05
+CUS0106,Dynamic Equipments,EPC,Power,India,Gujarat,Ahmedabad,West,Advance,6100000,Active,2026-07-05,2026-07-05
+CUS0107,Superior Solutions,Dealer,Mining,India,Delhi,New Delhi,North,Advance,8050000,Active,2026-07-05,2026-07-05
+CUS0108,National Components,EPC,Automotive,India,Tamil Nadu,Chennai,South,Net 30,3150000,Active,2026-07-05,2026-07-05
+CUS0109,Precision Systems,EPC,Manufacturing,UAE,Dubai,Dubai,Export,Net 45,9950000,Active,2026-07-05,2026-07-05
+CUS0110,Industrial Equipments,EPC,Manufacturing,USA,Ohio,Columbus,Export,Net 60,9900000,Active,2026-07-05,2026-07-05
+CUS0111,Industrial Equipments,Distributor,Cement,UAE,Dubai,Dubai,Export,Advance,5350000,Active,2026-07-05,2026-07-05
+CUS0112,Prime Equipments,Distributor,Automotive,India,Karnataka,Bengaluru,South,Net 60,8100000,Active,2026-07-05,2026-07-05
+CUS0113,Modern Systems,EPC,Cement,India,Karnataka,Bengaluru,South,Net 30,8800000,Active,2026-07-05,2026-07-05
+CUS0114,Superior Technologies,Distributor,Automotive,India,Karnataka,Bengaluru,South,Net 60,5450000,Active,2026-07-05,2026-07-05
+CUS0115,Global Components,Export,Steel,India,Delhi,New Delhi,North,Net 45,8750000,Active,2026-07-05,2026-07-05
+CUS0116,Dynamic Solutions,Distributor,Cement,UAE,Dubai,Dubai,Export,Net 60,1100000,Active,2026-07-05,2026-07-05
+CUS0117,National Solutions,Distributor,Construction,India,Tamil Nadu,Chennai,South,Net 30,1550000,Active,2026-07-05,2026-07-05
+CUS0118,Dynamic Components,OEM,Cement,India,Tamil Nadu,Chennai,South,Advance,6800000,Active,2026-07-05,2026-07-05
+CUS0119,Dynamic Industries,OEM,Construction,India,Madhya Pradesh,Indore,Central,Net 45,5700000,Active,2026-07-05,2026-07-05
+CUS0120,Industrial Systems,EPC,Cement,India,Tamil Nadu,Chennai,South,Advance,9150000,Active,2026-07-05,2026-07-05
+CUS0121,Alpha Systems,OEM,Mining,India,Tamil Nadu,Chennai,South,Advance,5550000,Active,2026-07-05,2026-07-05
+CUS0122,United Solutions,Export,Steel,India,Tamil Nadu,Chennai,South,Net 45,8300000,Active,2026-07-05,2026-07-05
+CUS0123,United Manufacturing,Dealer,Steel,India,Tamil Nadu,Chennai,South,Net 45,7350000,Active,2026-07-05,2026-07-05
+CUS0124,Global Systems,Dealer,Power,USA,Ohio,Columbus,Export,Net 60,7100000,Active,2026-07-05,2026-07-05
+CUS0125,Global Engineering,EPC,Mining,India,West Bengal,Kolkata,East,Advance,2200000,Active,2026-07-05,2026-07-05
+CUS0126,Prime Equipments,Dealer,Manufacturing,USA,Ohio,Columbus,Export,Net 60,5950000,Active,2026-07-05,2026-07-05
+CUS0127,Global Technologies,Distributor,Manufacturing,India,Karnataka,Bengaluru,South,Net 60,9100000,Active,2026-07-05,2026-07-05
+CUS0128,Dynamic Manufacturing,EPC,Manufacturing,India,Tamil Nadu,Chennai,South,Net 60,3600000,Active,2026-07-05,2026-07-05
+CUS0129,Superior Equipments,Export,Construction,India,Maharashtra,Pune,West,Net 60,1850000,Active,2026-07-05,2026-07-05
+CUS0130,Superior Manufacturing,Distributor,Power,USA,Ohio,Columbus,Export,Net 30,2350000,Active,2026-07-05,2026-07-05
+CUS0131,Superior Engineering,OEM,Power,USA,Ohio,Columbus,Export,Net 45,2600000,Active,2026-07-05,2026-07-05
+CUS0132,Alpha Solutions,Dealer,Cement,India,Madhya Pradesh,Indore,Central,Net 45,6200000,Active,2026-07-05,2026-07-05
+CUS0133,Prime Equipments,OEM,Automotive,India,West Bengal,Kolkata,East,Advance,5800000,Active,2026-07-05,2026-07-05
+CUS0134,Modern Systems,Export,Automotive,India,Gujarat,Ahmedabad,West,Net 60,5900000,Active,2026-07-05,2026-07-05
+CUS0135,Prime Components,OEM,Manufacturing,India,Karnataka,Bengaluru,South,Advance,550000,Active,2026-07-05,2026-07-05
+CUS0136,Global Solutions,Distributor,Manufacturing,India,Madhya Pradesh,Indore,Central,Net 45,5500000,Active,2026-07-05,2026-07-05
+CUS0137,United Solutions,Export,Mining,India,West Bengal,Kolkata,East,Net 45,8500000,Active,2026-07-05,2026-07-05
+CUS0138,Industrial Systems,Export,Steel,UAE,Dubai,Dubai,Export,Net 60,2950000,Active,2026-07-05,2026-07-05
+CUS0139,Prime Manufacturing,Distributor,Construction,Germany,Bavaria,Munich,Export,Net 30,2300000,Active,2026-07-05,2026-07-05
+CUS0140,Global Industries,Distributor,Cement,India,Madhya Pradesh,Indore,Central,Net 45,1200000,Active,2026-07-05,2026-07-05
+CUS0141,Precision Engineering,Dealer,Power,India,Delhi,New Delhi,North,Net 30,8300000,Active,2026-07-05,2026-07-05
+CUS0142,Modern Equipments,Distributor,Power,India,Maharashtra,Pune,West,Net 45,1050000,Active,2026-07-05,2026-07-05
+CUS0143,Precision Industries,Dealer,Power,Germany,Bavaria,Munich,Export,Net 30,2400000,Active,2026-07-05,2026-07-05
+CUS0144,Superior Components,Dealer,Cement,India,Delhi,New Delhi,North,Net 30,9550000,Active,2026-07-05,2026-07-05
+CUS0145,United Manufacturing,Dealer,Construction,India,Madhya Pradesh,Indore,Central,Net 30,2100000,Active,2026-07-05,2026-07-05
+CUS0146,Global Equipments,EPC,Cement,India,Madhya Pradesh,Indore,Central,Advance,9100000,Active,2026-07-05,2026-07-05
+CUS0147,United Equipments,Export,Steel,Germany,Bavaria,Munich,Export,Advance,9500000,Active,2026-07-05,2026-07-05
+CUS0148,Precision Engineering,Export,Cement,Germany,Bavaria,Munich,Export,Net 30,5100000,Active,2026-07-05,2026-07-05
+CUS0149,Prime Systems,EPC,Cement,India,Gujarat,Ahmedabad,West,Net 60,3850000,Active,2026-07-05,2026-07-05
+CUS0150,Industrial Systems,Dealer,Steel,India,Delhi,New Delhi,North,Net 30,1400000,Active,2026-07-05,2026-07-05
